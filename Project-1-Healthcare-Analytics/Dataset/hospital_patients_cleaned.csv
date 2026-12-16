@@ -1,0 +1,1001 @@
+Patient_ID,Age,Gender,Department,Admission_Date,Admission_Type,Triage_Level,Wait_Time_Minutes,Length_of_Stay,Bed_Type,Doctor_ID,Treatment_Cost,Satisfaction_Score,Admission_Month,Admission_Day,Waiting_Category,Stay_Category
+P1,43,Female,General Medicine,2026-11-24,Scheduled,Low,75,2,Private,D105,30208,1.0,November,Tuesday,High,Short Stay
+P2,43,Male,Cardiology,2026-02-27,Scheduled,Low,112,12,General,D103,74980,5.0,February,Friday,High,Long Stay
+P3,43,Male,Cardiology,2026-01-13,Walk-in,High,83,2,General,D102,12510,4.0,January,Tuesday,High,Short Stay
+P4,43,Female,Neurology,2026-05-21,Emergency,Critical,166,14,General,D103,46045,3.0,May,Thursday,High,Long Stay
+P5,43,Male,General Medicine,2026-05-06,Walk-in,Medium,50,13,ICU,D105,12537,3.0,May,Wednesday,Medium,Long Stay
+P6,43,Male,Pediatrics,2026-04-25,Emergency,High,82,9,General,D104,74683,3.0,April,Saturday,High,Long Stay
+P7,43,Male,Neurology,2026-03-13,Scheduled,Low,20,11,General,D105,71134,4.0,March,Friday,Low,Long Stay
+P8,43,Male,Cardiology,2026-02-22,Walk-in,Medium,75,5,General,D104,74254,3.0,February,Sunday,High,Medium Stay
+P9,43,Male,Cardiology,2026-12-13,Emergency,Low,100,7,Private,D104,15782,4.0,December,Sunday,High,Medium Stay
+P10,43,Male,Cardiology,2026-10-07,Emergency,Medium,151,12,General,D101,67587,3.0,October,Wednesday,High,Long Stay
+P11,24,Male,General Medicine,2026-02-14,Scheduled,High,6,5,General,D102,84238,3.0,February,Saturday,Low,Medium Stay
+P12,3,Male,General Medicine,2026-10-30,Walk-in,High,14,7,General,D105,77720,3.0,October,Friday,Low,Medium Stay
+P13,22,Male,Neurology,2026-08-05,Emergency,Medium,129,13,General,D104,80004,3.0,August,Wednesday,High,Long Stay
+P14,53,Male,Pediatrics,2026-01-17,Walk-in,Low,85,4,Private,D105,24072,3.0,January,Saturday,High,Medium Stay
+P15,2,Female,Neurology,2026-01-16,Emergency,Low,144,8,ICU,D105,83015,3.0,January,Friday,High,Long Stay
+P16,88,Female,Orthopedics,2026-02-17,Walk-in,High,74,13,Private,D104,96003,3.0,February,Tuesday,High,Long Stay
+P17,30,Male,Cardiology,2026-04-22,Walk-in,High,154,11,Private,D103,90938,3.0,April,Wednesday,High,Long Stay
+P18,38,Female,Cardiology,2026-04-30,Scheduled,Critical,36,14,General,D102,74746,3.0,April,Thursday,Medium,Long Stay
+P19,2,Female,Cardiology,2026-09-16,Scheduled,Medium,109,10,General,D102,47702,3.0,September,Wednesday,High,Long Stay
+P20,64,Male,Neurology,2026-11-05,Scheduled,Critical,88,13,Private,D101,8057,3.0,November,Thursday,High,Long Stay
+P21,60,Male,Pediatrics,2026-01-14,Scheduled,Medium,133,11,General,D101,32916,4.0,January,Wednesday,High,Long Stay
+P22,21,Male,Pediatrics,2026-10-15,Emergency,Medium,62,10,ICU,D101,29268,3.0,October,Thursday,High,Long Stay
+P23,33,Female,Pediatrics,2026-04-12,Emergency,Low,150,7,General,D102,45978,4.0,April,Sunday,High,Medium Stay
+P24,76,Female,Pediatrics,2026-11-29,Emergency,Medium,138,10,General,D103,25259,3.0,November,Sunday,High,Long Stay
+P25,58,Male,Pediatrics,2026-12-26,Scheduled,High,49,5,Private,D102,55583,5.0,December,Saturday,Medium,Medium Stay
+P26,22,Male,Neurology,2026-10-07,Emergency,Medium,101,11,Private,D102,81400,4.0,October,Wednesday,High,Long Stay
+P27,89,Male,Cardiology,2026-08-03,Scheduled,Medium,27,6,Private,D102,36293,2.0,August,Monday,Low,Medium Stay
+P28,49,Female,Neurology,2026-04-23,Walk-in,Medium,27,5,General,D102,9043,5.0,April,Thursday,Low,Medium Stay
+P29,59,Female,Neurology,2026-08-18,Scheduled,Low,158,7,Private,D103,52430,3.0,August,Tuesday,High,Medium Stay
+P30,42,Female,Neurology,2026-10-29,Scheduled,Low,139,12,General,D101,40893,4.0,October,Thursday,High,Long Stay
+P31,60,Female,Orthopedics,2026-05-23,Scheduled,High,83,2,General,D105,42642,5.0,May,Saturday,High,Short Stay
+P32,80,Male,General Medicine,2026-01-04,Walk-in,High,48,5,ICU,D101,80065,2.0,January,Sunday,Medium,Medium Stay
+P33,15,Male,Pediatrics,2026-03-23,Walk-in,Medium,31,10,Private,D101,32868,4.0,March,Monday,Medium,Long Stay
+P34,62,Male,Pediatrics,2026-12-24,Walk-in,Low,30,3,General,D105,28309,5.0,December,Thursday,Low,Medium Stay
+P35,62,Male,Orthopedics,2026-08-05,Walk-in,Critical,101,9,Private,D102,25284,5.0,August,Wednesday,High,Long Stay
+P36,47,Female,Neurology,2026-06-24,Emergency,Medium,40,13,General,D103,71000,5.0,June,Wednesday,Medium,Long Stay
+P37,62,Female,Orthopedics,2026-05-23,Walk-in,Medium,113,6,General,D103,86179,1.0,May,Saturday,High,Medium Stay
+P38,51,Male,Orthopedics,2026-03-21,Walk-in,High,59,13,General,D101,64107,3.0,March,Saturday,Medium,Long Stay
+P39,55,Male,Cardiology,2026-04-21,Emergency,Medium,73,10,ICU,D105,67049,4.0,April,Tuesday,High,Long Stay
+P40,64,Female,General Medicine,2026-06-22,Walk-in,Low,65,3,General,D104,31265,4.0,June,Monday,High,Medium Stay
+P41,3,Male,Pediatrics,2026-02-22,Emergency,Critical,134,7,Private,D102,83490,4.0,February,Sunday,High,Medium Stay
+P42,51,Female,Neurology,2026-02-17,Scheduled,Medium,59,4,General,D101,25880,5.0,February,Tuesday,Medium,Medium Stay
+P43,7,Male,Pediatrics,2026-07-14,Emergency,Medium,126,14,Private,D103,86579,3.0,July,Tuesday,High,Long Stay
+P44,21,Male,Pediatrics,2026-02-19,Scheduled,Low,101,3,General,D105,2255,2.0,February,Thursday,High,Medium Stay
+P45,73,Male,General Medicine,2026-07-03,Walk-in,Low,84,8,Private,D105,3502,4.0,July,Friday,High,Long Stay
+P46,39,Male,Pediatrics,2026-06-26,Scheduled,Medium,91,13,General,D101,72192,3.0,June,Friday,High,Long Stay
+P47,18,Male,Pediatrics,2026-11-06,Scheduled,Low,42,4,Private,D104,67424,3.0,November,Friday,Medium,Medium Stay
+P48,4,Male,Orthopedics,2026-05-16,Scheduled,Medium,123,11,ICU,D103,77838,1.0,May,Saturday,High,Long Stay
+P49,89,Male,General Medicine,2026-01-23,Walk-in,Medium,82,1,Private,D101,72966,4.0,January,Friday,High,Short Stay
+P50,60,Female,Cardiology,2026-08-24,Emergency,High,161,6,General,D104,43366,5.0,August,Monday,High,Medium Stay
+P51,14,Female,Neurology,2026-10-02,Scheduled,High,158,10,ICU,D105,29425,3.0,October,Friday,High,Long Stay
+P52,9,Female,Pediatrics,2026-03-05,Walk-in,High,39,11,General,D102,54328,3.0,March,Thursday,Medium,Long Stay
+P53,53,Female,Neurology,2026-07-13,Walk-in,Medium,83,11,Private,D103,69396,2.0,July,Monday,High,Long Stay
+P54,2,Female,Cardiology,2026-02-10,Scheduled,Critical,71,1,ICU,D103,73694,1.0,February,Tuesday,High,Short Stay
+P55,84,Male,Neurology,2026-10-10,Walk-in,Low,91,5,General,D104,7806,3.0,October,Saturday,High,Medium Stay
+P56,60,Male,Cardiology,2026-05-31,Walk-in,High,161,7,General,D101,88274,3.0,May,Sunday,High,Medium Stay
+P57,71,Female,Orthopedics,2026-11-18,Walk-in,High,38,6,General,D105,19106,5.0,November,Wednesday,Medium,Medium Stay
+P58,44,Male,Pediatrics,2026-11-13,Scheduled,Medium,101,14,General,D104,58731,5.0,November,Friday,High,Long Stay
+P59,8,Female,Cardiology,2026-07-05,Emergency,Low,173,2,Private,D102,77010,2.0,July,Sunday,High,Short Stay
+P60,47,Female,Neurology,2026-10-23,Emergency,Critical,173,11,General,D102,84533,2.0,October,Friday,High,Long Stay
+P61,35,Male,Pediatrics,2026-04-09,Emergency,Medium,155,4,General,D102,34599,2.0,April,Thursday,High,Medium Stay
+P62,78,Male,Orthopedics,2026-12-27,Scheduled,Low,75,11,General,D104,73326,5.0,December,Sunday,High,Long Stay
+P63,81,Male,Pediatrics,2026-02-05,Emergency,High,7,2,General,D105,77706,5.0,February,Thursday,Low,Short Stay
+P64,36,Female,Cardiology,2026-01-24,Scheduled,Medium,62,11,General,D103,11004,1.0,January,Saturday,High,Long Stay
+P65,50,Male,Orthopedics,2026-12-05,Scheduled,Low,36,1,ICU,D101,53364,4.0,December,Saturday,Medium,Short Stay
+P66,4,Female,Neurology,2026-04-27,Emergency,Critical,35,3,General,D103,27792,4.0,April,Monday,Medium,Medium Stay
+P67,2,Female,Orthopedics,2026-05-29,Walk-in,Medium,86,3,ICU,D105,97752,1.0,May,Friday,High,Medium Stay
+P68,6,Female,Orthopedics,2026-02-10,Scheduled,Medium,47,12,General,D103,66912,4.0,February,Tuesday,Medium,Long Stay
+P69,54,Male,General Medicine,2026-04-30,Emergency,Medium,139,7,General,D104,56645,5.0,April,Thursday,High,Medium Stay
+P70,4,Male,Orthopedics,2026-02-21,Walk-in,High,109,1,Private,D102,9232,4.0,February,Saturday,High,Short Stay
+P71,54,Female,Orthopedics,2026-07-14,Emergency,Critical,5,9,General,D105,80210,5.0,July,Tuesday,Low,Long Stay
+P72,63,Male,Pediatrics,2026-05-23,Walk-in,Medium,65,11,General,D105,56766,1.0,May,Saturday,High,Long Stay
+P73,18,Male,Neurology,2026-08-21,Walk-in,Critical,18,6,General,D103,83588,2.0,August,Friday,Low,Medium Stay
+P74,44,Male,Pediatrics,2026-11-22,Scheduled,Low,10,4,General,D104,50542,1.0,November,Sunday,Low,Medium Stay
+P75,34,Female,Pediatrics,2026-07-06,Walk-in,Medium,107,3,General,D103,7913,4.0,July,Monday,High,Medium Stay
+P76,74,Female,Cardiology,2026-03-25,Scheduled,Medium,14,3,General,D103,95449,5.0,March,Wednesday,Low,Medium Stay
+P77,62,Male,Pediatrics,2026-07-09,Scheduled,Low,75,2,General,D105,12567,4.0,July,Thursday,High,Short Stay
+P78,14,Female,General Medicine,2026-07-01,Emergency,Medium,94,2,General,D103,40379,4.0,July,Wednesday,High,Short Stay
+P79,48,Male,General Medicine,2026-04-18,Emergency,Critical,162,14,General,D102,76968,2.0,April,Saturday,High,Long Stay
+P80,15,Male,Cardiology,2026-12-10,Walk-in,Low,153,12,General,D103,2319,4.0,December,Thursday,High,Long Stay
+P81,72,Male,Neurology,2026-05-17,Scheduled,High,130,13,General,D102,92005,2.0,May,Sunday,High,Long Stay
+P82,78,Male,Neurology,2026-12-26,Scheduled,High,101,10,General,D105,94026,5.0,December,Saturday,High,Long Stay
+P83,87,Female,Pediatrics,2026-12-16,Scheduled,Low,78,5,ICU,D104,88120,5.0,December,Wednesday,High,Medium Stay
+P84,62,Female,Pediatrics,2026-11-28,Scheduled,Medium,119,9,General,D102,6791,2.0,November,Saturday,High,Long Stay
+P85,40,Female,Pediatrics,2026-02-06,Emergency,Medium,174,2,Private,D104,99272,1.0,February,Friday,High,Short Stay
+P86,85,Male,Neurology,2026-11-08,Scheduled,High,55,2,General,D104,2329,5.0,November,Sunday,Medium,Short Stay
+P87,80,Male,Orthopedics,2026-11-22,Walk-in,Medium,60,12,ICU,D102,76387,1.0,November,Sunday,Medium,Long Stay
+P88,82,Male,General Medicine,2026-03-29,Emergency,High,45,6,General,D105,63032,5.0,March,Sunday,Medium,Medium Stay
+P89,53,Female,Orthopedics,2026-10-01,Emergency,Low,36,13,ICU,D101,46078,5.0,October,Thursday,Medium,Long Stay
+P90,24,Male,Orthopedics,2026-05-06,Emergency,High,19,10,Private,D104,90662,3.0,May,Wednesday,Low,Long Stay
+P91,26,Female,Neurology,2026-03-25,Scheduled,Low,66,2,General,D104,23300,4.0,March,Wednesday,High,Short Stay
+P92,89,Female,Orthopedics,2026-08-25,Walk-in,Medium,159,12,ICU,D105,77700,4.0,August,Tuesday,High,Long Stay
+P93,60,Female,Cardiology,2026-07-14,Emergency,Low,32,4,General,D105,52945,1.0,July,Tuesday,Medium,Medium Stay
+P94,41,Female,Pediatrics,2026-05-19,Emergency,Low,68,6,General,D103,57609,4.0,May,Tuesday,High,Medium Stay
+P95,29,Female,Cardiology,2026-11-24,Scheduled,Medium,134,5,Private,D105,62562,1.0,November,Tuesday,High,Medium Stay
+P96,15,Female,General Medicine,2026-12-19,Walk-in,Medium,131,1,ICU,D104,92045,5.0,December,Saturday,High,Short Stay
+P97,45,Male,Pediatrics,2026-10-13,Scheduled,High,40,6,General,D102,63901,3.0,October,Tuesday,Medium,Medium Stay
+P98,65,Male,Orthopedics,2026-04-23,Scheduled,High,118,1,General,D101,7703,3.0,April,Thursday,High,Short Stay
+P99,89,Female,General Medicine,2026-12-17,Walk-in,Low,17,3,Private,D103,94645,5.0,December,Thursday,Low,Medium Stay
+P100,71,Female,Pediatrics,2026-06-16,Scheduled,Low,19,10,Private,D102,65115,2.0,June,Tuesday,Low,Long Stay
+P101,9,Male,Orthopedics,2026-01-29,Walk-in,Medium,93,5,ICU,D101,90090,2.0,January,Thursday,High,Medium Stay
+P102,88,Female,Cardiology,2026-04-28,Walk-in,High,26,14,Private,D101,29676,4.0,April,Tuesday,Low,Long Stay
+P103,1,Female,Pediatrics,2026-01-17,Emergency,Medium,78,10,General,D101,63710,1.0,January,Saturday,High,Long Stay
+P104,8,Male,Orthopedics,2026-06-11,Emergency,Medium,29,13,ICU,D102,62077,3.0,June,Thursday,Low,Long Stay
+P105,88,Female,Cardiology,2026-07-25,Emergency,Medium,105,5,General,D103,91340,4.0,July,Saturday,High,Medium Stay
+P106,63,Female,General Medicine,2026-05-18,Scheduled,Low,180,13,General,D103,47440,5.0,May,Monday,High,Long Stay
+P107,11,Female,General Medicine,2026-02-03,Walk-in,Low,175,10,General,D101,38923,3.0,February,Tuesday,High,Long Stay
+P108,81,Male,General Medicine,2026-04-19,Scheduled,High,121,6,General,D102,31802,1.0,April,Sunday,High,Medium Stay
+P109,8,Male,General Medicine,2026-10-18,Emergency,Medium,170,12,General,D101,92331,1.0,October,Sunday,High,Long Stay
+P110,35,Male,Neurology,2026-06-11,Walk-in,Medium,45,10,Private,D105,64904,2.0,June,Thursday,Medium,Long Stay
+P111,35,Female,Pediatrics,2026-04-19,Scheduled,Medium,177,8,General,D103,62162,4.0,April,Sunday,High,Long Stay
+P112,33,Female,Pediatrics,2026-12-02,Emergency,High,92,5,General,D104,67169,5.0,December,Wednesday,High,Medium Stay
+P113,5,Male,Neurology,2026-09-13,Scheduled,Critical,172,14,Private,D101,70147,3.0,September,Sunday,High,Long Stay
+P114,41,Female,Orthopedics,2026-07-22,Scheduled,Low,114,11,General,D105,24075,1.0,July,Wednesday,High,Long Stay
+P115,28,Female,Orthopedics,2026-11-26,Walk-in,Medium,124,1,General,D103,84015,3.0,November,Thursday,High,Short Stay
+P116,7,Female,General Medicine,2026-08-23,Emergency,Medium,101,5,General,D102,76716,5.0,August,Sunday,High,Medium Stay
+P117,73,Female,Cardiology,2026-03-15,Emergency,Low,149,3,ICU,D103,11304,3.0,March,Sunday,High,Medium Stay
+P118,72,Female,Orthopedics,2026-05-16,Scheduled,Low,61,4,General,D102,61622,4.0,May,Saturday,High,Medium Stay
+P119,12,Male,Cardiology,2026-03-13,Emergency,High,134,13,General,D102,56215,2.0,March,Friday,High,Long Stay
+P120,34,Female,Pediatrics,2026-05-07,Scheduled,Medium,100,8,General,D101,82146,3.0,May,Thursday,High,Long Stay
+P121,33,Male,Cardiology,2026-10-15,Scheduled,Medium,125,7,General,D101,75973,2.0,October,Thursday,High,Medium Stay
+P122,48,Female,Pediatrics,2026-10-03,Scheduled,Low,66,11,General,D103,14521,5.0,October,Saturday,High,Long Stay
+P123,23,Male,Neurology,2026-05-15,Walk-in,Low,141,5,General,D105,26028,2.0,May,Friday,High,Medium Stay
+P124,62,Female,Neurology,2026-10-27,Scheduled,Medium,72,2,General,D103,41328,3.0,October,Tuesday,High,Short Stay
+P125,88,Male,General Medicine,2026-08-08,Emergency,Medium,85,6,ICU,D104,29301,3.0,August,Saturday,High,Medium Stay
+P126,37,Female,Orthopedics,2026-10-26,Scheduled,Low,21,11,General,D102,40015,1.0,October,Monday,Low,Long Stay
+P127,44,Male,General Medicine,2026-07-24,Walk-in,Critical,121,6,General,D102,89276,3.0,July,Friday,High,Medium Stay
+P128,86,Female,Pediatrics,2026-07-05,Walk-in,High,54,10,General,D101,38845,2.0,July,Sunday,Medium,Long Stay
+P129,35,Male,General Medicine,2026-04-23,Emergency,Medium,116,10,General,D105,88818,1.0,April,Thursday,High,Long Stay
+P130,65,Female,Cardiology,2026-03-12,Walk-in,Critical,98,14,Private,D101,78394,3.0,March,Thursday,High,Long Stay
+P131,47,Male,Pediatrics,2026-09-18,Scheduled,High,172,11,General,D104,46159,3.0,September,Friday,High,Long Stay
+P132,78,Male,Neurology,2026-09-10,Emergency,Low,89,6,General,D103,45714,5.0,September,Thursday,High,Medium Stay
+P133,3,Female,Orthopedics,2026-02-16,Emergency,Low,153,14,Private,D103,82722,1.0,February,Monday,High,Long Stay
+P134,1,Female,Pediatrics,2026-01-25,Emergency,Medium,150,9,General,D105,98730,5.0,January,Sunday,High,Long Stay
+P135,5,Male,Pediatrics,2026-02-26,Walk-in,High,161,11,General,D101,27230,5.0,February,Thursday,High,Long Stay
+P136,14,Female,Cardiology,2026-03-20,Emergency,High,156,8,General,D101,94554,5.0,March,Friday,High,Long Stay
+P137,27,Male,Orthopedics,2026-11-18,Emergency,High,78,8,General,D104,51262,4.0,November,Wednesday,High,Long Stay
+P138,9,Male,Neurology,2026-03-23,Walk-in,Critical,113,1,General,D103,92201,5.0,March,Monday,High,Short Stay
+P139,79,Male,Pediatrics,2026-12-15,Scheduled,Low,149,5,General,D101,43722,2.0,December,Tuesday,High,Medium Stay
+P140,15,Female,Pediatrics,2026-08-05,Emergency,High,22,7,General,D105,48359,3.0,August,Wednesday,Low,Medium Stay
+P141,42,Male,Cardiology,2026-11-02,Emergency,Medium,46,6,ICU,D103,64796,4.0,November,Monday,Medium,Medium Stay
+P142,77,Male,General Medicine,2026-02-02,Emergency,Critical,105,5,General,D104,42159,5.0,February,Monday,High,Medium Stay
+P143,51,Female,Neurology,2026-07-17,Emergency,Low,49,8,General,D105,89052,3.0,July,Friday,Medium,Long Stay
+P144,63,Female,Orthopedics,2026-07-15,Scheduled,Low,86,3,General,D102,92209,1.0,July,Wednesday,High,Medium Stay
+P145,52,Female,Pediatrics,2026-11-02,Emergency,Low,21,6,General,D104,7239,1.0,November,Monday,Low,Medium Stay
+P146,4,Female,Pediatrics,2026-08-28,Emergency,Low,77,5,General,D105,93951,3.0,August,Friday,High,Medium Stay
+P147,23,Male,Neurology,2026-09-28,Walk-in,Medium,18,8,ICU,D101,52886,2.0,September,Monday,Low,Long Stay
+P148,15,Male,General Medicine,2026-05-09,Scheduled,High,161,4,Private,D102,29195,3.0,May,Saturday,High,Medium Stay
+P149,43,Male,Pediatrics,2026-10-11,Scheduled,Medium,136,8,ICU,D104,96859,3.0,October,Sunday,High,Long Stay
+P150,29,Male,Neurology,2026-01-06,Scheduled,Medium,86,10,ICU,D101,98299,4.0,January,Tuesday,High,Long Stay
+P151,36,Female,Cardiology,2026-12-15,Scheduled,Medium,152,14,General,D102,36674,1.0,December,Tuesday,High,Long Stay
+P152,13,Male,General Medicine,2026-02-28,Scheduled,Critical,124,2,General,D103,20105,1.0,February,Saturday,High,Short Stay
+P153,32,Male,Orthopedics,2026-12-16,Scheduled,Critical,124,9,General,D101,31739,5.0,December,Wednesday,High,Long Stay
+P154,71,Female,Pediatrics,2026-10-02,Scheduled,Medium,51,13,General,D105,33969,3.0,October,Friday,Medium,Long Stay
+P155,59,Male,Neurology,2026-05-17,Walk-in,Medium,111,9,ICU,D104,16497,3.0,May,Sunday,High,Long Stay
+P156,86,Male,Cardiology,2026-11-25,Emergency,Low,112,14,General,D102,3816,2.0,November,Wednesday,High,Long Stay
+P157,28,Male,Orthopedics,2026-06-24,Walk-in,High,13,10,ICU,D101,94019,1.0,June,Wednesday,Low,Long Stay
+P158,66,Male,Neurology,2026-02-27,Emergency,Medium,83,10,General,D103,61254,2.0,February,Friday,High,Long Stay
+P159,42,Male,Neurology,2026-05-31,Walk-in,High,159,13,ICU,D104,89695,4.0,May,Sunday,High,Long Stay
+P160,45,Male,Orthopedics,2026-08-11,Scheduled,Critical,19,6,ICU,D104,71385,5.0,August,Tuesday,Low,Medium Stay
+P161,62,Female,Cardiology,2026-03-22,Walk-in,Medium,23,4,Private,D101,89148,2.0,March,Sunday,Low,Medium Stay
+P162,57,Female,Cardiology,2026-08-21,Emergency,High,94,4,Private,D103,35826,1.0,August,Friday,High,Medium Stay
+P163,6,Male,General Medicine,2026-01-02,Scheduled,High,30,13,General,D102,65365,4.0,January,Friday,Low,Long Stay
+P164,28,Male,Pediatrics,2026-05-15,Scheduled,Medium,158,6,Private,D101,86242,3.0,May,Friday,High,Medium Stay
+P165,28,Female,Orthopedics,2026-09-14,Walk-in,High,158,5,ICU,D102,52100,4.0,September,Monday,High,Medium Stay
+P166,44,Male,Orthopedics,2026-04-02,Scheduled,Critical,178,6,Private,D104,92099,2.0,April,Thursday,High,Medium Stay
+P167,84,Male,Orthopedics,2026-09-17,Scheduled,Critical,96,7,Private,D102,6359,1.0,September,Thursday,High,Medium Stay
+P168,30,Male,Cardiology,2026-02-24,Scheduled,High,86,7,Private,D103,98205,2.0,February,Tuesday,High,Medium Stay
+P169,62,Female,Pediatrics,2026-11-17,Scheduled,Critical,135,9,Private,D105,14809,3.0,November,Tuesday,High,Long Stay
+P170,75,Male,General Medicine,2026-06-02,Scheduled,Medium,46,8,General,D103,66450,3.0,June,Tuesday,Medium,Long Stay
+P171,89,Female,Neurology,2026-11-24,Emergency,High,23,13,Private,D102,40428,1.0,November,Tuesday,Low,Long Stay
+P172,62,Male,Neurology,2026-09-17,Walk-in,High,21,6,General,D101,96990,5.0,September,Thursday,Low,Medium Stay
+P173,1,Female,Orthopedics,2026-11-08,Walk-in,Medium,165,12,General,D104,74790,4.0,November,Sunday,High,Long Stay
+P174,27,Female,Pediatrics,2026-04-12,Walk-in,Medium,80,6,General,D105,92321,4.0,April,Sunday,High,Medium Stay
+P175,62,Male,Cardiology,2026-03-20,Emergency,Low,67,14,General,D101,4093,3.0,March,Friday,High,Long Stay
+P176,77,Female,Pediatrics,2026-07-11,Walk-in,Low,135,5,General,D101,46498,2.0,July,Saturday,High,Medium Stay
+P177,3,Male,Pediatrics,2026-03-24,Walk-in,Low,111,1,General,D103,42985,2.0,March,Tuesday,High,Short Stay
+P178,70,Female,Cardiology,2026-10-04,Scheduled,Medium,53,9,General,D102,34009,5.0,October,Sunday,Medium,Long Stay
+P179,72,Male,Orthopedics,2026-09-29,Scheduled,Medium,59,9,General,D103,84094,2.0,September,Tuesday,Medium,Long Stay
+P180,27,Male,Pediatrics,2026-01-01,Scheduled,Medium,158,9,General,D102,19718,4.0,January,Thursday,High,Long Stay
+P181,9,Female,Neurology,2026-11-03,Walk-in,High,103,11,Private,D103,18705,2.0,November,Tuesday,High,Long Stay
+P182,62,Male,Cardiology,2026-06-15,Scheduled,High,56,8,ICU,D101,89618,5.0,June,Monday,Medium,Long Stay
+P183,37,Male,General Medicine,2026-09-08,Emergency,High,104,13,Private,D104,64598,4.0,September,Tuesday,High,Long Stay
+P184,51,Female,Orthopedics,2026-01-10,Scheduled,Low,121,10,ICU,D102,79878,2.0,January,Saturday,High,Long Stay
+P185,44,Male,Cardiology,2026-02-27,Walk-in,Medium,122,13,Private,D105,14239,4.0,February,Friday,High,Long Stay
+P186,24,Male,General Medicine,2026-07-05,Walk-in,Low,11,3,General,D105,48622,3.0,July,Sunday,Low,Medium Stay
+P187,79,Female,General Medicine,2026-06-07,Walk-in,Medium,50,1,Private,D101,48665,3.0,June,Sunday,Medium,Short Stay
+P188,59,Female,Pediatrics,2026-05-03,Scheduled,Medium,50,11,Private,D103,34274,3.0,May,Sunday,Medium,Long Stay
+P189,32,Male,Pediatrics,2026-01-30,Emergency,High,104,12,General,D103,13419,2.0,January,Friday,High,Long Stay
+P190,88,Male,Pediatrics,2026-05-04,Emergency,High,148,12,General,D101,17003,5.0,May,Monday,High,Long Stay
+P191,52,Female,Cardiology,2026-10-18,Emergency,Low,156,8,Private,D105,32866,4.0,October,Sunday,High,Long Stay
+P192,62,Female,Cardiology,2026-02-10,Emergency,Medium,58,7,General,D105,23988,1.0,February,Tuesday,Medium,Medium Stay
+P193,58,Male,Orthopedics,2026-02-13,Scheduled,Medium,66,13,Private,D103,57894,3.0,February,Friday,High,Long Stay
+P194,52,Female,Pediatrics,2026-09-06,Emergency,Low,133,5,General,D102,92444,3.0,September,Sunday,High,Medium Stay
+P195,12,Male,General Medicine,2026-02-05,Scheduled,High,53,10,General,D104,7674,1.0,February,Thursday,Medium,Long Stay
+P196,39,Male,Neurology,2026-09-30,Walk-in,Low,29,7,General,D102,72538,1.0,September,Wednesday,Low,Medium Stay
+P197,2,Male,Orthopedics,2026-03-06,Scheduled,Medium,14,10,General,D105,95103,2.0,March,Friday,Low,Long Stay
+P198,3,Male,Cardiology,2026-03-07,Walk-in,Medium,122,4,General,D102,68446,4.0,March,Saturday,High,Medium Stay
+P199,56,Male,Orthopedics,2026-12-04,Scheduled,Medium,148,9,Private,D104,31072,3.0,December,Friday,High,Long Stay
+P200,81,Female,Orthopedics,2026-09-01,Emergency,High,161,11,Private,D102,35717,5.0,September,Tuesday,High,Long Stay
+P201,59,Female,Orthopedics,2026-10-09,Scheduled,High,96,10,ICU,D102,89345,2.0,October,Friday,High,Long Stay
+P202,2,Female,Orthopedics,2026-03-26,Emergency,Medium,138,14,General,D102,28651,2.0,March,Thursday,High,Long Stay
+P203,2,Female,Neurology,2026-05-16,Scheduled,Low,148,2,Private,D102,46291,5.0,May,Saturday,High,Short Stay
+P204,54,Male,Pediatrics,2026-09-28,Scheduled,Low,152,9,General,D101,65350,5.0,September,Monday,High,Long Stay
+P205,87,Male,General Medicine,2026-11-07,Emergency,High,84,9,General,D105,84020,5.0,November,Saturday,High,Long Stay
+P206,1,Male,Orthopedics,2026-08-05,Emergency,Medium,75,5,General,D104,6646,1.0,August,Wednesday,High,Medium Stay
+P207,19,Male,Orthopedics,2026-04-19,Scheduled,High,82,11,General,D105,41713,3.0,April,Sunday,High,Long Stay
+P208,2,Female,Orthopedics,2026-10-04,Walk-in,Critical,47,1,General,D101,69936,1.0,October,Sunday,Medium,Short Stay
+P209,53,Male,Pediatrics,2026-12-20,Walk-in,Medium,158,7,General,D101,46331,3.0,December,Sunday,High,Medium Stay
+P210,44,Male,Cardiology,2026-04-13,Walk-in,Medium,94,10,Private,D101,24185,1.0,April,Monday,High,Long Stay
+P211,32,Female,Cardiology,2026-06-09,Emergency,Critical,82,10,Private,D101,86263,4.0,June,Tuesday,High,Long Stay
+P212,70,Female,Neurology,2026-07-24,Walk-in,Critical,165,4,General,D102,54107,3.0,July,Friday,High,Medium Stay
+P213,32,Female,Cardiology,2026-12-10,Walk-in,Low,30,9,General,D105,68554,2.0,December,Thursday,Low,Long Stay
+P214,68,Female,Orthopedics,2026-11-29,Scheduled,Critical,125,6,General,D103,19563,3.0,November,Sunday,High,Medium Stay
+P215,55,Male,Orthopedics,2026-07-11,Walk-in,Medium,49,13,General,D104,72729,3.0,July,Saturday,Medium,Long Stay
+P216,75,Male,Orthopedics,2026-08-13,Scheduled,Medium,67,3,Private,D101,17701,3.0,August,Thursday,High,Medium Stay
+P217,56,Female,Neurology,2026-09-22,Walk-in,High,72,6,General,D105,71072,4.0,September,Tuesday,High,Medium Stay
+P218,17,Male,Orthopedics,2026-08-20,Walk-in,High,158,13,Private,D101,50217,1.0,August,Thursday,High,Long Stay
+P219,38,Male,Cardiology,2026-03-03,Emergency,Medium,6,10,ICU,D101,46610,2.0,March,Tuesday,Low,Long Stay
+P220,24,Male,Pediatrics,2026-05-07,Scheduled,Low,146,6,General,D101,86422,1.0,May,Thursday,High,Medium Stay
+P221,69,Female,Pediatrics,2026-04-26,Walk-in,Medium,112,5,ICU,D101,52131,1.0,April,Sunday,High,Medium Stay
+P222,70,Male,General Medicine,2026-02-02,Emergency,Medium,34,2,General,D101,31410,5.0,February,Monday,Medium,Short Stay
+P223,86,Female,Cardiology,2026-06-23,Scheduled,Low,53,10,General,D104,60715,4.0,June,Tuesday,Medium,Long Stay
+P224,11,Male,Orthopedics,2026-01-11,Walk-in,Low,144,10,General,D105,40665,5.0,January,Sunday,High,Long Stay
+P225,16,Male,Pediatrics,2026-10-29,Scheduled,Medium,48,2,General,D101,17957,4.0,October,Thursday,Medium,Short Stay
+P226,73,Male,Cardiology,2026-10-11,Emergency,Medium,165,7,General,D101,50127,1.0,October,Sunday,High,Medium Stay
+P227,59,Female,Pediatrics,2026-04-28,Scheduled,Medium,17,2,General,D101,65589,1.0,April,Tuesday,Low,Short Stay
+P228,70,Male,Orthopedics,2026-10-29,Emergency,Medium,82,12,Private,D101,48008,4.0,October,Thursday,High,Long Stay
+P229,80,Female,Pediatrics,2026-04-23,Scheduled,Medium,130,6,ICU,D102,63920,1.0,April,Thursday,High,Medium Stay
+P230,3,Female,General Medicine,2026-01-04,Emergency,Medium,102,5,Private,D102,34875,1.0,January,Sunday,High,Medium Stay
+P231,20,Female,General Medicine,2026-02-06,Scheduled,Critical,30,4,General,D103,3626,2.0,February,Friday,Low,Medium Stay
+P232,59,Male,Pediatrics,2026-12-29,Scheduled,Medium,153,7,Private,D101,92815,5.0,December,Tuesday,High,Medium Stay
+P233,36,Male,Cardiology,2026-11-20,Walk-in,High,160,8,Private,D103,65822,5.0,November,Friday,High,Long Stay
+P234,19,Male,Cardiology,2026-01-31,Scheduled,High,52,4,Private,D104,73765,5.0,January,Saturday,Medium,Medium Stay
+P235,67,Male,Cardiology,2026-04-28,Scheduled,Critical,172,1,Private,D103,74413,3.0,April,Tuesday,High,Short Stay
+P236,19,Female,Pediatrics,2026-02-04,Scheduled,Medium,70,1,ICU,D105,35642,2.0,February,Wednesday,High,Short Stay
+P237,20,Female,Cardiology,2026-01-17,Emergency,Medium,91,1,General,D102,40311,5.0,January,Saturday,High,Short Stay
+P238,71,Female,Orthopedics,2026-06-19,Scheduled,High,83,11,Private,D102,34356,5.0,June,Friday,High,Long Stay
+P239,52,Male,General Medicine,2026-02-06,Emergency,Medium,27,1,General,D101,5809,2.0,February,Friday,Low,Short Stay
+P240,33,Female,Orthopedics,2026-09-21,Walk-in,Medium,85,5,ICU,D101,45371,1.0,September,Monday,High,Medium Stay
+P241,40,Male,Cardiology,2026-05-02,Emergency,High,52,4,General,D104,36875,5.0,May,Saturday,Medium,Medium Stay
+P242,39,Female,Orthopedics,2026-05-23,Scheduled,Medium,128,13,General,D104,11465,1.0,May,Saturday,High,Long Stay
+P243,82,Male,Cardiology,2026-12-09,Scheduled,Low,134,14,General,D105,68095,5.0,December,Wednesday,High,Long Stay
+P244,1,Male,Pediatrics,2026-09-06,Scheduled,Low,88,9,Private,D101,75844,4.0,September,Sunday,High,Long Stay
+P245,11,Female,Orthopedics,2026-04-20,Emergency,Medium,24,3,General,D101,67250,3.0,April,Monday,Low,Medium Stay
+P246,57,Female,Pediatrics,2026-10-04,Scheduled,Medium,50,14,General,D104,88889,5.0,October,Sunday,Medium,Long Stay
+P247,89,Female,Pediatrics,2026-03-09,Scheduled,Critical,135,7,ICU,D104,17250,4.0,March,Monday,High,Medium Stay
+P248,50,Female,Neurology,2026-10-20,Walk-in,High,16,11,ICU,D104,48023,2.0,October,Tuesday,Low,Long Stay
+P249,23,Male,Cardiology,2026-10-23,Scheduled,Critical,44,8,General,D102,48624,4.0,October,Friday,Medium,Long Stay
+P250,31,Female,General Medicine,2026-08-31,Scheduled,Low,70,6,General,D103,18427,2.0,August,Monday,High,Medium Stay
+P251,42,Female,Cardiology,2026-05-05,Scheduled,High,104,12,Private,D103,35276,5.0,May,Tuesday,High,Long Stay
+P252,7,Female,General Medicine,2026-08-31,Scheduled,High,82,13,ICU,D101,73643,2.0,August,Monday,High,Long Stay
+P253,16,Male,Cardiology,2026-07-28,Scheduled,Low,20,10,General,D102,81012,4.0,July,Tuesday,Low,Long Stay
+P254,60,Male,Pediatrics,2026-04-08,Scheduled,Low,87,13,Private,D104,5439,3.0,April,Wednesday,High,Long Stay
+P255,2,Female,Orthopedics,2026-02-18,Emergency,Low,166,1,General,D101,87848,1.0,February,Wednesday,High,Short Stay
+P256,1,Male,Orthopedics,2026-02-19,Emergency,Critical,48,8,Private,D102,89331,1.0,February,Thursday,Medium,Long Stay
+P257,48,Female,Neurology,2026-12-04,Emergency,Critical,138,10,Private,D105,80672,3.0,December,Friday,High,Long Stay
+P258,12,Male,General Medicine,2026-08-09,Emergency,Medium,104,3,General,D102,81703,1.0,August,Sunday,High,Medium Stay
+P259,69,Male,General Medicine,2026-07-01,Scheduled,High,26,8,General,D101,19300,5.0,July,Wednesday,Low,Long Stay
+P260,37,Male,General Medicine,2026-08-05,Scheduled,Critical,22,12,ICU,D103,62289,5.0,August,Wednesday,Low,Long Stay
+P261,32,Male,Pediatrics,2026-07-30,Emergency,Medium,16,4,Private,D104,19182,4.0,July,Thursday,Low,Medium Stay
+P262,9,Female,General Medicine,2026-08-28,Walk-in,Low,127,8,General,D105,72507,4.0,August,Friday,High,Long Stay
+P263,19,Female,Orthopedics,2026-01-28,Emergency,Medium,121,11,Private,D102,52912,2.0,January,Wednesday,High,Long Stay
+P264,48,Female,Pediatrics,2026-12-11,Walk-in,Medium,55,1,Private,D101,28909,4.0,December,Friday,Medium,Short Stay
+P265,80,Male,Cardiology,2026-12-01,Scheduled,Medium,75,3,General,D101,21659,5.0,December,Tuesday,High,Medium Stay
+P266,3,Female,General Medicine,2026-11-27,Scheduled,High,52,6,Private,D104,33403,4.0,November,Friday,Medium,Medium Stay
+P267,20,Female,General Medicine,2026-02-20,Emergency,Medium,23,9,General,D101,35586,1.0,February,Friday,Low,Long Stay
+P268,24,Female,Cardiology,2026-02-01,Scheduled,High,10,2,ICU,D101,12360,2.0,February,Sunday,Low,Short Stay
+P269,54,Male,General Medicine,2026-07-26,Scheduled,High,88,11,General,D104,23424,2.0,July,Sunday,High,Long Stay
+P270,33,Male,Cardiology,2026-06-23,Walk-in,Low,159,1,General,D105,50791,5.0,June,Tuesday,High,Short Stay
+P271,24,Male,Pediatrics,2026-02-25,Scheduled,High,57,10,General,D103,5065,4.0,February,Wednesday,Medium,Long Stay
+P272,75,Female,Orthopedics,2026-05-08,Walk-in,Low,111,3,Private,D103,70795,1.0,May,Friday,High,Medium Stay
+P273,72,Female,Cardiology,2026-04-09,Emergency,High,105,4,Private,D102,14300,4.0,April,Thursday,High,Medium Stay
+P274,36,Female,Neurology,2026-04-08,Walk-in,Medium,52,11,ICU,D105,35370,3.0,April,Wednesday,Medium,Long Stay
+P275,38,Male,Cardiology,2026-10-02,Scheduled,Medium,139,5,Private,D102,71831,4.0,October,Friday,High,Medium Stay
+P276,84,Male,General Medicine,2026-08-18,Walk-in,High,73,3,General,D103,29209,5.0,August,Tuesday,High,Medium Stay
+P277,89,Female,Pediatrics,2026-03-13,Emergency,Critical,15,13,ICU,D104,22927,4.0,March,Friday,Low,Long Stay
+P278,25,Male,Pediatrics,2026-08-05,Scheduled,Medium,147,10,General,D101,36579,2.0,August,Wednesday,High,Long Stay
+P279,18,Male,Cardiology,2026-04-04,Scheduled,Low,135,11,Private,D103,11032,1.0,April,Saturday,High,Long Stay
+P280,82,Male,Orthopedics,2026-05-23,Walk-in,Low,126,2,General,D105,95254,5.0,May,Saturday,High,Short Stay
+P281,66,Male,Neurology,2026-08-25,Scheduled,Medium,73,2,Private,D103,80413,3.0,August,Tuesday,High,Short Stay
+P282,54,Female,Pediatrics,2026-05-08,Walk-in,Low,27,7,Private,D105,42731,1.0,May,Friday,Low,Medium Stay
+P283,35,Male,General Medicine,2026-02-08,Emergency,Medium,41,9,Private,D105,94202,1.0,February,Sunday,Medium,Long Stay
+P284,80,Male,General Medicine,2026-08-15,Walk-in,Low,13,10,General,D105,55767,2.0,August,Saturday,Low,Long Stay
+P285,61,Male,Orthopedics,2026-10-09,Walk-in,Medium,19,2,General,D102,74302,2.0,October,Friday,Low,Short Stay
+P286,41,Male,Pediatrics,2026-02-20,Walk-in,Medium,135,7,General,D104,51954,2.0,February,Friday,High,Medium Stay
+P287,33,Female,Cardiology,2026-01-26,Scheduled,Low,97,7,Private,D103,90365,5.0,January,Monday,High,Medium Stay
+P288,68,Female,General Medicine,2026-11-30,Scheduled,Medium,21,11,General,D104,87757,4.0,November,Monday,Low,Long Stay
+P289,33,Male,Orthopedics,2026-10-04,Walk-in,Low,158,7,ICU,D101,27102,1.0,October,Sunday,High,Medium Stay
+P290,14,Male,Pediatrics,2026-01-08,Emergency,Medium,153,3,General,D103,36433,4.0,January,Thursday,High,Medium Stay
+P291,21,Male,Pediatrics,2026-02-17,Scheduled,High,76,12,General,D104,17932,4.0,February,Tuesday,High,Long Stay
+P292,48,Male,Pediatrics,2026-05-02,Scheduled,Critical,153,7,Private,D104,27714,2.0,May,Saturday,High,Medium Stay
+P293,20,Male,Pediatrics,2026-03-27,Walk-in,Medium,125,1,General,D101,59803,4.0,March,Friday,High,Short Stay
+P294,8,Male,Pediatrics,2026-07-28,Emergency,Medium,15,10,ICU,D105,41743,1.0,July,Tuesday,Low,Long Stay
+P295,7,Female,General Medicine,2026-09-06,Scheduled,Low,170,1,Private,D103,4552,1.0,September,Sunday,High,Short Stay
+P296,67,Male,Orthopedics,2026-09-04,Walk-in,High,76,5,General,D103,58627,3.0,September,Friday,High,Medium Stay
+P297,17,Female,Pediatrics,2026-04-20,Emergency,Low,110,2,General,D101,47987,5.0,April,Monday,High,Short Stay
+P298,33,Female,Neurology,2026-07-25,Walk-in,Low,129,9,General,D105,81810,4.0,July,Saturday,High,Long Stay
+P299,48,Male,Neurology,2026-01-31,Emergency,High,39,7,General,D103,47380,5.0,January,Saturday,Medium,Medium Stay
+P300,76,Female,Orthopedics,2026-03-26,Scheduled,Low,123,4,Private,D103,31250,5.0,March,Thursday,High,Medium Stay
+P301,59,Female,Cardiology,2026-07-14,Emergency,Low,18,4,General,D103,70344,5.0,July,Tuesday,Low,Medium Stay
+P302,86,Female,Cardiology,2026-01-02,Emergency,Low,18,2,General,D105,66686,5.0,January,Friday,Low,Short Stay
+P303,22,Female,Cardiology,2026-07-19,Walk-in,Low,14,5,General,D101,47028,1.0,July,Sunday,Low,Medium Stay
+P304,30,Female,Neurology,2026-05-16,Scheduled,Low,144,4,General,D103,17295,4.0,May,Saturday,High,Medium Stay
+P305,38,Female,Cardiology,2026-08-21,Scheduled,Medium,42,12,General,D104,57248,3.0,August,Friday,Medium,Long Stay
+P306,51,Male,General Medicine,2026-05-27,Emergency,Medium,112,13,ICU,D105,82205,5.0,May,Wednesday,High,Long Stay
+P307,54,Female,Pediatrics,2026-08-05,Scheduled,Low,123,1,Private,D102,12523,3.0,August,Wednesday,High,Short Stay
+P308,8,Female,Neurology,2026-12-23,Scheduled,Medium,38,12,Private,D101,47530,1.0,December,Wednesday,Medium,Long Stay
+P309,27,Female,Orthopedics,2026-10-12,Scheduled,Medium,173,8,Private,D104,15769,1.0,October,Monday,High,Long Stay
+P310,27,Male,Orthopedics,2026-12-05,Scheduled,High,14,3,General,D103,65042,2.0,December,Saturday,Low,Medium Stay
+P311,21,Female,Pediatrics,2026-09-07,Walk-in,Low,126,14,ICU,D102,46645,5.0,September,Monday,High,Long Stay
+P312,30,Male,Neurology,2026-03-21,Scheduled,Critical,149,6,General,D101,92743,2.0,March,Saturday,High,Medium Stay
+P313,28,Female,Cardiology,2026-04-08,Scheduled,Low,149,4,General,D105,64142,3.0,April,Wednesday,High,Medium Stay
+P314,64,Male,Cardiology,2026-06-01,Emergency,Medium,119,9,General,D102,27557,4.0,June,Monday,High,Long Stay
+P315,69,Male,General Medicine,2026-04-22,Walk-in,High,5,7,General,D102,81782,2.0,April,Wednesday,Low,Medium Stay
+P316,61,Female,General Medicine,2026-01-30,Scheduled,Medium,16,9,Private,D104,80382,1.0,January,Friday,Low,Long Stay
+P317,48,Female,Cardiology,2026-10-24,Scheduled,Critical,107,10,General,D101,39085,5.0,October,Saturday,High,Long Stay
+P318,19,Male,Orthopedics,2026-10-05,Emergency,Medium,8,3,Private,D104,52708,3.0,October,Monday,Low,Medium Stay
+P319,4,Female,Orthopedics,2026-02-01,Walk-in,Low,174,1,General,D104,53357,1.0,February,Sunday,High,Short Stay
+P320,35,Male,General Medicine,2026-06-10,Emergency,Low,145,5,General,D103,15470,4.0,June,Wednesday,High,Medium Stay
+P321,64,Male,Pediatrics,2026-01-30,Walk-in,High,102,3,Private,D105,80712,5.0,January,Friday,High,Medium Stay
+P322,49,Male,Cardiology,2026-01-26,Scheduled,High,110,6,General,D102,81082,4.0,January,Monday,High,Medium Stay
+P323,17,Male,General Medicine,2026-10-27,Emergency,Low,89,8,General,D101,8805,4.0,October,Tuesday,High,Long Stay
+P324,44,Male,General Medicine,2026-09-02,Walk-in,Low,125,11,General,D105,84324,5.0,September,Wednesday,High,Long Stay
+P325,30,Female,Cardiology,2026-09-15,Scheduled,Medium,136,13,Private,D105,96884,5.0,September,Tuesday,High,Long Stay
+P326,46,Male,Cardiology,2026-09-29,Walk-in,Medium,86,4,Private,D101,64028,4.0,September,Tuesday,High,Medium Stay
+P327,6,Male,Orthopedics,2026-03-22,Walk-in,Medium,23,5,General,D105,52772,3.0,March,Sunday,Low,Medium Stay
+P328,37,Female,Pediatrics,2026-01-30,Walk-in,Low,134,5,ICU,D103,54104,5.0,January,Friday,High,Medium Stay
+P329,24,Male,Pediatrics,2026-09-18,Emergency,Medium,16,4,ICU,D105,75616,1.0,September,Friday,Low,Medium Stay
+P330,46,Female,Cardiology,2026-02-11,Walk-in,High,85,4,Private,D103,91300,2.0,February,Wednesday,High,Medium Stay
+P331,53,Female,Neurology,2026-04-06,Scheduled,High,78,4,Private,D102,8630,3.0,April,Monday,High,Medium Stay
+P332,60,Female,General Medicine,2026-02-05,Walk-in,Low,102,4,General,D102,17701,5.0,February,Thursday,High,Medium Stay
+P333,63,Male,General Medicine,2026-11-01,Scheduled,Critical,10,4,Private,D104,16859,5.0,November,Sunday,Low,Medium Stay
+P334,85,Male,Cardiology,2026-02-04,Walk-in,Medium,140,5,General,D103,23183,3.0,February,Wednesday,High,Medium Stay
+P335,32,Male,Neurology,2026-12-12,Scheduled,Medium,129,2,General,D102,42438,2.0,December,Saturday,High,Short Stay
+P336,87,Female,Orthopedics,2026-05-01,Scheduled,High,55,2,ICU,D105,99285,4.0,May,Friday,Medium,Short Stay
+P337,33,Male,Cardiology,2026-07-26,Emergency,Critical,15,9,Private,D101,99423,1.0,July,Sunday,Low,Long Stay
+P338,67,Female,Cardiology,2026-03-03,Walk-in,Low,131,2,General,D101,44244,5.0,March,Tuesday,High,Short Stay
+P339,18,Male,General Medicine,2026-10-19,Scheduled,Low,144,6,General,D103,76312,2.0,October,Monday,High,Medium Stay
+P340,25,Female,Cardiology,2026-05-07,Scheduled,Low,77,2,Private,D104,17021,1.0,May,Thursday,High,Short Stay
+P341,54,Male,Cardiology,2026-10-24,Walk-in,Low,6,5,General,D105,71863,3.0,October,Saturday,Low,Medium Stay
+P342,58,Male,Cardiology,2026-11-01,Scheduled,Medium,12,4,General,D103,57565,5.0,November,Sunday,Low,Medium Stay
+P343,67,Male,General Medicine,2026-01-21,Emergency,Low,143,12,General,D101,50043,4.0,January,Wednesday,High,Long Stay
+P344,46,Female,Orthopedics,2026-11-14,Scheduled,Medium,128,7,General,D103,75150,3.0,November,Saturday,High,Medium Stay
+P345,24,Female,Orthopedics,2026-02-11,Scheduled,Medium,57,7,Private,D105,66361,5.0,February,Wednesday,Medium,Medium Stay
+P346,32,Male,Cardiology,2026-08-03,Scheduled,Low,14,13,General,D102,3245,2.0,August,Monday,Low,Long Stay
+P347,47,Male,General Medicine,2026-12-03,Emergency,High,116,6,Private,D105,43011,1.0,December,Thursday,High,Medium Stay
+P348,86,Female,Orthopedics,2026-10-26,Emergency,Medium,12,10,General,D102,12355,1.0,October,Monday,Low,Long Stay
+P349,23,Female,Orthopedics,2026-10-17,Emergency,Medium,40,5,Private,D102,50692,5.0,October,Saturday,Medium,Medium Stay
+P350,66,Female,Orthopedics,2026-09-25,Walk-in,High,110,1,ICU,D102,51004,3.0,September,Friday,High,Short Stay
+P351,27,Male,General Medicine,2026-06-11,Emergency,Critical,18,12,Private,D103,31714,4.0,June,Thursday,Low,Long Stay
+P352,2,Female,General Medicine,2026-05-14,Scheduled,Low,90,3,ICU,D101,19198,2.0,May,Thursday,High,Medium Stay
+P353,17,Male,Cardiology,2026-04-15,Walk-in,Low,153,9,ICU,D103,68951,5.0,April,Wednesday,High,Long Stay
+P354,33,Female,Pediatrics,2026-12-09,Emergency,Medium,54,14,General,D101,3652,2.0,December,Wednesday,Medium,Long Stay
+P355,9,Male,Orthopedics,2026-06-10,Scheduled,Critical,171,1,Private,D105,45625,1.0,June,Wednesday,High,Short Stay
+P356,43,Female,Pediatrics,2026-05-03,Walk-in,Critical,24,5,ICU,D104,87982,4.0,May,Sunday,Low,Medium Stay
+P357,48,Female,General Medicine,2026-05-16,Walk-in,Low,91,2,General,D105,20740,2.0,May,Saturday,High,Short Stay
+P358,39,Female,General Medicine,2026-07-22,Walk-in,Medium,139,4,General,D103,5810,5.0,July,Wednesday,High,Medium Stay
+P359,42,Female,General Medicine,2026-03-09,Walk-in,Medium,141,14,ICU,D103,18569,4.0,March,Monday,High,Long Stay
+P360,26,Female,Pediatrics,2026-12-10,Walk-in,Medium,133,14,Private,D101,81120,3.0,December,Thursday,High,Long Stay
+P361,50,Male,General Medicine,2026-11-27,Scheduled,Medium,158,11,General,D103,28783,5.0,November,Friday,High,Long Stay
+P362,25,Female,Cardiology,2026-06-03,Walk-in,Medium,170,1,General,D102,80047,2.0,June,Wednesday,High,Short Stay
+P363,24,Female,General Medicine,2026-08-23,Emergency,Low,42,3,Private,D103,11471,4.0,August,Sunday,Medium,Medium Stay
+P364,13,Female,Neurology,2026-06-11,Walk-in,Medium,48,10,General,D101,8163,5.0,June,Thursday,Medium,Long Stay
+P365,60,Male,Pediatrics,2026-02-07,Scheduled,Medium,90,7,Private,D101,65087,4.0,February,Saturday,High,Medium Stay
+P366,7,Female,Neurology,2026-01-05,Scheduled,Medium,48,10,Private,D102,64071,4.0,January,Monday,Medium,Long Stay
+P367,57,Male,General Medicine,2026-08-23,Emergency,Low,78,3,Private,D101,18065,4.0,August,Sunday,High,Medium Stay
+P368,36,Female,Cardiology,2026-11-15,Walk-in,Medium,123,4,General,D104,85456,2.0,November,Sunday,High,Medium Stay
+P369,45,Female,Orthopedics,2026-10-16,Emergency,High,126,2,Private,D105,50348,5.0,October,Friday,High,Short Stay
+P370,20,Male,General Medicine,2026-02-21,Walk-in,Medium,138,3,Private,D103,21154,1.0,February,Saturday,High,Medium Stay
+P371,65,Female,Cardiology,2026-02-07,Walk-in,High,149,9,Private,D104,22229,1.0,February,Saturday,High,Long Stay
+P372,8,Male,Pediatrics,2026-10-03,Emergency,Low,55,3,General,D103,54587,2.0,October,Saturday,Medium,Medium Stay
+P373,16,Male,Neurology,2026-04-20,Walk-in,Medium,42,11,General,D104,51713,2.0,April,Monday,Medium,Long Stay
+P374,14,Female,Neurology,2026-09-17,Walk-in,Low,156,5,ICU,D103,28997,4.0,September,Thursday,High,Medium Stay
+P375,76,Male,Neurology,2026-05-16,Scheduled,Critical,55,2,General,D102,23101,5.0,May,Saturday,Medium,Short Stay
+P376,87,Female,Pediatrics,2026-03-09,Scheduled,Low,14,4,General,D101,42391,5.0,March,Monday,Low,Medium Stay
+P377,15,Female,Cardiology,2026-06-28,Emergency,Medium,124,12,General,D101,77863,3.0,June,Sunday,High,Long Stay
+P378,66,Male,Pediatrics,2026-02-05,Emergency,Low,153,13,Private,D102,74723,3.0,February,Thursday,High,Long Stay
+P379,32,Male,Neurology,2026-05-06,Scheduled,Medium,74,7,General,D104,97221,1.0,May,Wednesday,High,Medium Stay
+P380,87,Male,General Medicine,2026-07-09,Walk-in,Medium,89,14,General,D105,61405,3.0,July,Thursday,High,Long Stay
+P381,63,Male,Orthopedics,2026-05-26,Emergency,Low,61,7,General,D104,36948,3.0,May,Tuesday,High,Medium Stay
+P382,86,Female,Pediatrics,2026-03-22,Walk-in,High,130,12,Private,D101,55031,1.0,March,Sunday,High,Long Stay
+P383,51,Female,Pediatrics,2026-08-13,Scheduled,High,43,3,General,D105,39921,1.0,August,Thursday,Medium,Medium Stay
+P384,25,Male,Cardiology,2026-10-06,Scheduled,Medium,37,5,General,D103,74571,3.0,October,Tuesday,Medium,Medium Stay
+P385,58,Female,Cardiology,2026-12-27,Walk-in,Medium,22,1,General,D105,79007,5.0,December,Sunday,Low,Short Stay
+P386,63,Female,Pediatrics,2026-06-04,Walk-in,High,61,10,ICU,D104,30460,3.0,June,Thursday,High,Long Stay
+P387,62,Female,Neurology,2026-11-10,Scheduled,High,100,10,General,D102,23071,4.0,November,Tuesday,High,Long Stay
+P388,22,Female,Orthopedics,2026-12-01,Scheduled,High,52,10,General,D103,68118,4.0,December,Tuesday,Medium,Long Stay
+P389,58,Male,Cardiology,2026-09-28,Scheduled,Low,46,11,General,D104,50282,4.0,September,Monday,Medium,Long Stay
+P390,58,Male,Neurology,2026-01-05,Emergency,Medium,31,1,ICU,D103,93725,2.0,January,Monday,Medium,Short Stay
+P391,86,Female,General Medicine,2026-12-08,Emergency,Low,78,5,Private,D105,60445,4.0,December,Tuesday,High,Medium Stay
+P392,49,Male,Cardiology,2026-10-11,Scheduled,Low,114,13,ICU,D101,83067,5.0,October,Sunday,High,Long Stay
+P393,52,Male,Neurology,2026-06-03,Scheduled,Medium,174,10,Private,D104,84208,2.0,June,Wednesday,High,Long Stay
+P394,42,Male,Neurology,2026-12-06,Walk-in,Critical,36,9,General,D102,56816,2.0,December,Sunday,Medium,Long Stay
+P395,70,Female,Orthopedics,2026-02-23,Scheduled,Critical,30,1,Private,D105,87779,4.0,February,Monday,Low,Short Stay
+P396,15,Female,Orthopedics,2026-03-10,Scheduled,High,29,1,General,D104,5060,3.0,March,Tuesday,Low,Short Stay
+P397,54,Female,General Medicine,2026-05-16,Scheduled,Low,79,4,General,D102,15731,1.0,May,Saturday,High,Medium Stay
+P398,60,Male,Neurology,2026-03-01,Walk-in,Medium,27,4,General,D104,79830,3.0,March,Sunday,Low,Medium Stay
+P399,8,Female,Neurology,2026-02-24,Walk-in,High,61,2,General,D105,22719,3.0,February,Tuesday,High,Short Stay
+P400,53,Female,Orthopedics,2026-10-11,Scheduled,Medium,130,9,ICU,D104,49042,2.0,October,Sunday,High,Long Stay
+P401,60,Male,Cardiology,2026-03-21,Walk-in,Medium,91,14,General,D103,51116,2.0,March,Saturday,High,Long Stay
+P402,5,Female,Cardiology,2026-05-20,Emergency,Medium,35,9,ICU,D105,28325,2.0,May,Wednesday,Medium,Long Stay
+P403,68,Female,Pediatrics,2026-05-25,Scheduled,High,68,13,General,D104,24597,5.0,May,Monday,High,Long Stay
+P404,6,Male,Orthopedics,2026-11-06,Scheduled,Low,37,13,General,D101,69439,5.0,November,Friday,Medium,Long Stay
+P405,47,Male,Pediatrics,2026-04-18,Scheduled,Medium,6,2,ICU,D104,16551,1.0,April,Saturday,Low,Short Stay
+P406,55,Male,Orthopedics,2026-06-25,Walk-in,High,22,14,Private,D103,95287,2.0,June,Thursday,Low,Long Stay
+P407,40,Female,General Medicine,2026-04-15,Walk-in,Low,179,9,Private,D102,26278,4.0,April,Wednesday,High,Long Stay
+P408,52,Female,Neurology,2026-12-18,Emergency,Critical,165,6,General,D102,93189,2.0,December,Friday,High,Medium Stay
+P409,16,Female,General Medicine,2026-11-21,Scheduled,Low,88,8,General,D102,17141,5.0,November,Saturday,High,Long Stay
+P410,13,Male,Orthopedics,2026-05-16,Scheduled,Low,39,10,Private,D101,69913,2.0,May,Saturday,Medium,Long Stay
+P411,30,Male,Neurology,2026-09-16,Emergency,Low,118,13,Private,D103,35615,5.0,September,Wednesday,High,Long Stay
+P412,19,Female,Cardiology,2026-09-08,Emergency,Low,150,13,General,D105,64751,2.0,September,Tuesday,High,Long Stay
+P413,17,Female,Cardiology,2026-05-09,Scheduled,Medium,114,4,ICU,D102,29452,4.0,May,Saturday,High,Medium Stay
+P414,63,Male,Pediatrics,2026-01-27,Emergency,Low,92,2,Private,D103,24725,1.0,January,Tuesday,High,Short Stay
+P415,19,Male,Orthopedics,2026-02-17,Emergency,Medium,76,2,ICU,D104,52391,4.0,February,Tuesday,High,Short Stay
+P416,58,Male,Orthopedics,2026-11-21,Emergency,Low,129,9,Private,D101,77060,5.0,November,Saturday,High,Long Stay
+P417,55,Male,Cardiology,2026-08-05,Scheduled,Low,34,1,Private,D103,13698,3.0,August,Wednesday,Medium,Short Stay
+P418,62,Female,General Medicine,2026-05-22,Walk-in,Low,176,12,General,D103,88711,4.0,May,Friday,High,Long Stay
+P419,23,Male,Neurology,2026-01-23,Scheduled,Low,57,7,General,D105,79850,2.0,January,Friday,Medium,Medium Stay
+P420,9,Female,General Medicine,2026-01-02,Walk-in,Medium,142,11,ICU,D103,4365,1.0,January,Friday,High,Long Stay
+P421,12,Female,General Medicine,2026-06-20,Scheduled,Low,91,14,General,D105,99553,2.0,June,Saturday,High,Long Stay
+P422,1,Female,Cardiology,2026-03-08,Walk-in,Medium,143,3,General,D101,99662,2.0,March,Sunday,High,Medium Stay
+P423,58,Male,Cardiology,2026-11-23,Walk-in,Low,168,3,General,D101,45372,4.0,November,Monday,High,Medium Stay
+P424,1,Male,Cardiology,2026-05-15,Scheduled,Medium,165,2,General,D104,46134,1.0,May,Friday,High,Short Stay
+P425,34,Male,Pediatrics,2026-03-24,Scheduled,Medium,179,14,ICU,D105,39823,3.0,March,Tuesday,High,Long Stay
+P426,48,Male,General Medicine,2026-08-15,Walk-in,Medium,17,10,ICU,D105,73158,2.0,August,Saturday,Low,Long Stay
+P427,89,Female,Orthopedics,2026-10-10,Emergency,Medium,44,6,General,D102,98076,1.0,October,Saturday,Medium,Medium Stay
+P428,1,Male,Neurology,2026-12-28,Scheduled,Low,93,13,General,D102,3949,3.0,December,Monday,High,Long Stay
+P429,16,Male,Pediatrics,2026-08-07,Scheduled,Medium,72,10,Private,D104,51396,2.0,August,Friday,High,Long Stay
+P430,61,Female,Orthopedics,2026-10-15,Scheduled,Medium,46,2,Private,D101,33912,1.0,October,Thursday,Medium,Short Stay
+P431,64,Male,General Medicine,2026-01-05,Emergency,Medium,151,10,ICU,D102,58947,4.0,January,Monday,High,Long Stay
+P432,63,Female,Cardiology,2026-02-27,Walk-in,Low,98,4,General,D103,99697,2.0,February,Friday,High,Medium Stay
+P433,69,Female,General Medicine,2026-02-08,Scheduled,Medium,23,10,General,D101,46387,2.0,February,Sunday,Low,Long Stay
+P434,22,Female,Neurology,2026-12-20,Scheduled,Critical,27,9,General,D103,65965,1.0,December,Sunday,Low,Long Stay
+P435,67,Female,Pediatrics,2026-03-18,Walk-in,High,58,9,ICU,D105,18508,2.0,March,Wednesday,Medium,Long Stay
+P436,76,Female,Pediatrics,2026-10-07,Scheduled,Critical,69,6,Private,D101,47592,3.0,October,Wednesday,High,Medium Stay
+P437,26,Female,Neurology,2026-01-19,Walk-in,Medium,144,13,Private,D104,3919,2.0,January,Monday,High,Long Stay
+P438,16,Female,Orthopedics,2026-07-09,Scheduled,High,28,4,General,D105,44595,5.0,July,Thursday,Low,Medium Stay
+P439,51,Female,Orthopedics,2026-10-26,Emergency,High,38,7,Private,D105,11617,3.0,October,Monday,Medium,Medium Stay
+P440,86,Male,Pediatrics,2026-10-10,Walk-in,Low,57,14,Private,D103,77268,1.0,October,Saturday,Medium,Long Stay
+P441,57,Male,Pediatrics,2026-03-17,Scheduled,Low,140,1,General,D105,35298,3.0,March,Tuesday,High,Short Stay
+P442,29,Male,Cardiology,2026-08-09,Walk-in,Medium,22,12,General,D102,8929,5.0,August,Sunday,Low,Long Stay
+P443,78,Male,Orthopedics,2026-03-07,Walk-in,Low,61,4,General,D101,16456,5.0,March,Saturday,High,Medium Stay
+P444,69,Female,Neurology,2026-01-22,Walk-in,Critical,116,5,General,D102,88676,2.0,January,Thursday,High,Medium Stay
+P445,47,Male,Orthopedics,2026-06-07,Scheduled,Medium,9,8,General,D103,85721,2.0,June,Sunday,Low,Long Stay
+P446,62,Female,Cardiology,2026-07-06,Walk-in,Medium,158,12,General,D103,39924,4.0,July,Monday,High,Long Stay
+P447,69,Male,Pediatrics,2026-01-21,Scheduled,Medium,162,2,General,D101,26240,3.0,January,Wednesday,High,Short Stay
+P448,76,Male,Pediatrics,2026-07-03,Scheduled,Medium,17,12,General,D105,89381,4.0,July,Friday,Low,Long Stay
+P449,16,Male,Cardiology,2026-04-18,Walk-in,Medium,87,5,General,D104,11228,5.0,April,Saturday,High,Medium Stay
+P450,48,Female,Neurology,2026-12-16,Emergency,Medium,33,6,ICU,D103,23686,2.0,December,Wednesday,Medium,Medium Stay
+P451,85,Male,Pediatrics,2026-05-08,Walk-in,Low,7,5,General,D101,13920,2.0,May,Friday,Low,Medium Stay
+P452,39,Female,General Medicine,2026-12-08,Walk-in,High,94,13,Private,D104,9432,2.0,December,Tuesday,High,Long Stay
+P453,33,Female,Pediatrics,2026-02-22,Walk-in,High,108,9,General,D105,65575,1.0,February,Sunday,High,Long Stay
+P454,23,Male,General Medicine,2026-07-01,Scheduled,High,127,10,Private,D103,73725,5.0,July,Wednesday,High,Long Stay
+P455,10,Male,Cardiology,2026-10-14,Walk-in,High,80,1,General,D101,95575,2.0,October,Wednesday,High,Short Stay
+P456,69,Male,Cardiology,2026-07-28,Scheduled,Medium,134,14,Private,D101,35910,5.0,July,Tuesday,High,Long Stay
+P457,34,Female,Pediatrics,2026-11-14,Walk-in,High,112,3,General,D101,32226,2.0,November,Saturday,High,Medium Stay
+P458,52,Male,Orthopedics,2026-03-21,Emergency,Low,160,14,Private,D103,75150,3.0,March,Saturday,High,Long Stay
+P459,10,Female,General Medicine,2026-05-02,Emergency,High,86,2,General,D104,61099,5.0,May,Saturday,High,Short Stay
+P460,19,Female,Neurology,2026-03-25,Emergency,High,81,12,Private,D101,88760,4.0,March,Wednesday,High,Long Stay
+P461,58,Male,Pediatrics,2026-04-01,Scheduled,Medium,6,13,General,D105,20013,1.0,April,Wednesday,Low,Long Stay
+P462,1,Male,Neurology,2026-07-31,Scheduled,Critical,131,3,General,D101,23446,4.0,July,Friday,High,Medium Stay
+P463,69,Female,Pediatrics,2026-01-13,Walk-in,Medium,139,10,General,D104,72375,5.0,January,Tuesday,High,Long Stay
+P464,4,Female,Orthopedics,2026-04-02,Scheduled,Medium,30,9,Private,D103,64509,2.0,April,Thursday,Low,Long Stay
+P465,16,Female,Orthopedics,2026-06-20,Scheduled,High,92,13,ICU,D101,97739,5.0,June,Saturday,High,Long Stay
+P466,24,Male,Orthopedics,2026-07-30,Emergency,Critical,20,14,Private,D101,2557,1.0,July,Thursday,Low,Long Stay
+P467,80,Female,Orthopedics,2026-12-09,Scheduled,Medium,155,9,General,D105,32666,5.0,December,Wednesday,High,Long Stay
+P468,2,Male,Cardiology,2026-05-08,Scheduled,Critical,172,10,General,D105,39389,2.0,May,Friday,High,Long Stay
+P469,32,Female,Cardiology,2026-05-17,Emergency,High,77,2,ICU,D101,49700,4.0,May,Sunday,High,Short Stay
+P470,84,Female,General Medicine,2026-03-23,Emergency,High,36,14,General,D101,26578,3.0,March,Monday,Medium,Long Stay
+P471,24,Male,Neurology,2026-12-26,Emergency,High,19,3,Private,D105,76779,4.0,December,Saturday,Low,Medium Stay
+P472,12,Female,Pediatrics,2026-02-25,Emergency,Medium,145,14,ICU,D104,11596,2.0,February,Wednesday,High,Long Stay
+P473,50,Male,Pediatrics,2026-07-15,Scheduled,Medium,9,4,ICU,D102,59500,2.0,July,Wednesday,Low,Medium Stay
+P474,35,Male,Cardiology,2026-01-20,Emergency,Medium,78,9,General,D102,74534,1.0,January,Tuesday,High,Long Stay
+P475,33,Female,Pediatrics,2026-08-29,Walk-in,High,56,3,General,D101,12129,5.0,August,Saturday,Medium,Medium Stay
+P476,33,Male,Cardiology,2026-04-24,Walk-in,High,81,13,General,D105,65394,5.0,April,Friday,High,Long Stay
+P477,61,Male,General Medicine,2026-04-13,Scheduled,Low,173,7,Private,D103,68046,4.0,April,Monday,High,Medium Stay
+P478,51,Female,Neurology,2026-08-24,Walk-in,Medium,114,12,General,D103,13596,3.0,August,Monday,High,Long Stay
+P479,43,Male,General Medicine,2026-06-29,Scheduled,Low,147,3,General,D102,67355,3.0,June,Monday,High,Medium Stay
+P480,12,Male,Orthopedics,2026-06-06,Scheduled,Medium,110,7,General,D104,14974,1.0,June,Saturday,High,Medium Stay
+P481,67,Male,Orthopedics,2026-04-27,Walk-in,Medium,131,7,General,D102,68673,2.0,April,Monday,High,Medium Stay
+P482,65,Female,Orthopedics,2026-04-25,Emergency,Medium,11,9,Private,D101,95433,1.0,April,Saturday,Low,Long Stay
+P483,33,Male,General Medicine,2026-01-13,Walk-in,Medium,44,2,Private,D104,72202,5.0,January,Tuesday,Medium,Short Stay
+P484,40,Female,Pediatrics,2026-12-04,Emergency,Medium,160,13,General,D103,76442,2.0,December,Friday,High,Long Stay
+P485,74,Female,Neurology,2026-04-09,Scheduled,Medium,164,6,General,D105,23818,1.0,April,Thursday,High,Medium Stay
+P486,43,Male,Orthopedics,2026-07-24,Emergency,High,103,9,ICU,D105,45246,4.0,July,Friday,High,Long Stay
+P487,44,Male,Orthopedics,2026-06-18,Walk-in,Medium,147,12,General,D101,57598,5.0,June,Thursday,High,Long Stay
+P488,29,Male,Orthopedics,2026-05-23,Scheduled,Low,89,12,Private,D102,4654,3.0,May,Saturday,High,Long Stay
+P489,13,Female,Neurology,2026-02-05,Walk-in,Low,69,2,ICU,D101,35758,1.0,February,Thursday,High,Short Stay
+P490,12,Male,Orthopedics,2026-05-23,Scheduled,Medium,136,2,General,D105,26204,5.0,May,Saturday,High,Short Stay
+P491,46,Male,Neurology,2026-06-29,Scheduled,Medium,15,13,General,D103,36928,5.0,June,Monday,Low,Long Stay
+P492,2,Male,Orthopedics,2026-11-25,Emergency,High,112,14,ICU,D105,55609,3.0,November,Wednesday,High,Long Stay
+P493,35,Male,General Medicine,2026-09-18,Scheduled,Medium,30,5,General,D104,32552,3.0,September,Friday,Low,Medium Stay
+P494,87,Male,General Medicine,2026-07-24,Walk-in,Medium,169,10,General,D105,12336,3.0,July,Friday,High,Long Stay
+P495,81,Female,Neurology,2026-12-14,Scheduled,Low,155,10,General,D105,49037,1.0,December,Monday,High,Long Stay
+P496,8,Female,General Medicine,2026-10-02,Walk-in,Medium,89,12,General,D104,18206,3.0,October,Friday,High,Long Stay
+P497,26,Male,Neurology,2026-06-19,Walk-in,Medium,172,10,Private,D102,36831,4.0,June,Friday,High,Long Stay
+P498,74,Male,General Medicine,2026-01-15,Scheduled,Medium,155,8,ICU,D105,45563,5.0,January,Thursday,High,Long Stay
+P499,34,Male,General Medicine,2026-03-01,Scheduled,Low,127,11,Private,D101,20361,3.0,March,Sunday,High,Long Stay
+P500,7,Male,Neurology,2026-05-14,Emergency,Medium,148,9,General,D105,43335,5.0,May,Thursday,High,Long Stay
+P501,68,Female,Pediatrics,2026-04-02,Emergency,Medium,72,2,General,D101,76469,2.0,April,Thursday,High,Short Stay
+P502,58,Male,General Medicine,2026-10-25,Emergency,Low,108,5,Private,D104,27816,2.0,October,Sunday,High,Medium Stay
+P503,75,Female,Orthopedics,2026-05-16,Scheduled,Critical,84,14,General,D105,17619,3.0,May,Saturday,High,Long Stay
+P504,29,Female,Pediatrics,2026-01-20,Scheduled,Low,163,7,Private,D104,94479,5.0,January,Tuesday,High,Medium Stay
+P505,36,Male,Neurology,2026-02-25,Scheduled,High,57,6,General,D104,28819,2.0,February,Wednesday,Medium,Medium Stay
+P506,89,Female,Pediatrics,2026-11-02,Scheduled,Low,110,6,Private,D102,13741,3.0,November,Monday,High,Medium Stay
+P507,21,Female,Cardiology,2026-08-11,Scheduled,Medium,157,7,General,D105,10798,5.0,August,Tuesday,High,Medium Stay
+P508,36,Female,Cardiology,2026-06-26,Scheduled,Medium,48,3,General,D101,27143,3.0,June,Friday,Medium,Medium Stay
+P509,10,Female,General Medicine,2026-06-10,Walk-in,Low,144,13,General,D101,51695,5.0,June,Wednesday,High,Long Stay
+P510,73,Male,General Medicine,2026-08-12,Emergency,Critical,94,3,General,D105,34747,2.0,August,Wednesday,High,Medium Stay
+P511,24,Male,Orthopedics,2026-11-07,Emergency,High,105,10,General,D102,23182,3.0,November,Saturday,High,Long Stay
+P512,64,Female,Pediatrics,2026-09-19,Walk-in,Medium,101,9,Private,D102,11415,2.0,September,Saturday,High,Long Stay
+P513,49,Male,Cardiology,2026-03-01,Scheduled,Medium,13,14,Private,D102,13085,3.0,March,Sunday,Low,Long Stay
+P514,36,Male,General Medicine,2026-07-17,Scheduled,Medium,16,8,Private,D101,17008,1.0,July,Friday,Low,Long Stay
+P515,82,Male,Pediatrics,2026-10-23,Scheduled,Critical,73,5,ICU,D104,89638,2.0,October,Friday,High,Medium Stay
+P516,24,Male,General Medicine,2026-04-08,Scheduled,High,32,6,General,D102,20452,2.0,April,Wednesday,Medium,Medium Stay
+P517,23,Male,General Medicine,2026-05-11,Emergency,High,60,11,General,D101,66075,4.0,May,Monday,Medium,Long Stay
+P518,62,Female,Cardiology,2026-01-23,Emergency,High,103,12,General,D101,10120,2.0,January,Friday,High,Long Stay
+P519,37,Male,Cardiology,2026-12-29,Scheduled,Medium,114,10,Private,D104,66385,5.0,December,Tuesday,High,Long Stay
+P520,12,Male,General Medicine,2026-08-12,Scheduled,Low,81,1,General,D105,75356,3.0,August,Wednesday,High,Short Stay
+P521,55,Male,Neurology,2026-01-01,Walk-in,Low,107,10,Private,D105,20170,1.0,January,Thursday,High,Long Stay
+P522,13,Male,General Medicine,2026-09-24,Walk-in,Low,110,12,General,D102,18259,5.0,September,Thursday,High,Long Stay
+P523,23,Female,General Medicine,2026-10-03,Scheduled,High,113,1,ICU,D102,24099,5.0,October,Saturday,High,Short Stay
+P524,89,Female,Orthopedics,2026-12-18,Walk-in,Medium,116,4,ICU,D104,11649,5.0,December,Friday,High,Medium Stay
+P525,30,Female,Orthopedics,2026-12-10,Scheduled,High,62,2,General,D102,97791,5.0,December,Thursday,High,Short Stay
+P526,17,Female,Orthopedics,2026-04-11,Scheduled,High,82,11,General,D104,61258,1.0,April,Saturday,High,Long Stay
+P527,62,Male,Neurology,2026-07-06,Walk-in,Medium,79,7,Private,D101,43037,4.0,July,Monday,High,Medium Stay
+P528,84,Female,Neurology,2026-08-09,Scheduled,Critical,46,2,General,D102,13805,2.0,August,Sunday,Medium,Short Stay
+P529,89,Male,General Medicine,2026-02-05,Scheduled,High,170,10,General,D101,45147,5.0,February,Thursday,High,Long Stay
+P530,86,Male,Orthopedics,2026-12-07,Emergency,Low,72,2,Private,D103,76280,2.0,December,Monday,High,Short Stay
+P531,13,Male,Neurology,2026-06-19,Scheduled,Medium,37,5,General,D104,48053,2.0,June,Friday,Medium,Medium Stay
+P532,59,Male,Cardiology,2026-11-16,Walk-in,Medium,75,4,Private,D103,99841,5.0,November,Monday,High,Medium Stay
+P533,19,Male,General Medicine,2026-06-10,Walk-in,Critical,60,8,Private,D102,93393,4.0,June,Wednesday,Medium,Long Stay
+P534,49,Female,Pediatrics,2026-12-06,Walk-in,High,109,4,General,D101,78215,2.0,December,Sunday,High,Medium Stay
+P535,12,Female,General Medicine,2026-03-05,Walk-in,Low,105,14,General,D102,97365,3.0,March,Thursday,High,Long Stay
+P536,61,Female,Pediatrics,2026-06-03,Scheduled,High,55,12,General,D103,12985,2.0,June,Wednesday,Medium,Long Stay
+P537,19,Female,Orthopedics,2026-09-17,Scheduled,Medium,78,6,Private,D102,95823,5.0,September,Thursday,High,Medium Stay
+P538,76,Male,Pediatrics,2026-06-08,Emergency,Critical,175,5,General,D105,14391,1.0,June,Monday,High,Medium Stay
+P539,9,Female,Orthopedics,2026-12-08,Scheduled,Medium,125,11,ICU,D103,6861,2.0,December,Tuesday,High,Long Stay
+P540,71,Male,Cardiology,2026-07-29,Scheduled,Critical,147,14,General,D102,65582,4.0,July,Wednesday,High,Long Stay
+P541,28,Female,Pediatrics,2026-06-17,Walk-in,Low,170,2,General,D101,53928,3.0,June,Wednesday,High,Short Stay
+P542,78,Male,General Medicine,2026-07-26,Scheduled,Low,147,11,General,D102,36364,3.0,July,Sunday,High,Long Stay
+P543,52,Male,Orthopedics,2026-12-23,Scheduled,Low,9,13,General,D101,84399,1.0,December,Wednesday,Low,Long Stay
+P544,83,Female,General Medicine,2026-06-01,Scheduled,High,87,12,General,D105,99035,1.0,June,Monday,High,Long Stay
+P545,16,Male,Neurology,2026-10-11,Scheduled,Low,55,14,General,D102,95330,2.0,October,Sunday,Medium,Long Stay
+P546,69,Male,Orthopedics,2026-03-07,Walk-in,Medium,14,8,General,D105,44923,5.0,March,Saturday,Low,Long Stay
+P547,12,Female,Pediatrics,2026-04-09,Emergency,Medium,144,2,General,D103,9919,4.0,April,Thursday,High,Short Stay
+P548,25,Male,Orthopedics,2026-08-04,Scheduled,Medium,8,9,General,D101,57896,3.0,August,Tuesday,Low,Long Stay
+P549,52,Female,General Medicine,2026-12-07,Walk-in,Critical,99,9,Private,D103,87818,1.0,December,Monday,High,Long Stay
+P550,85,Female,Cardiology,2026-07-14,Scheduled,High,150,3,General,D101,49396,4.0,July,Tuesday,High,Medium Stay
+P551,53,Female,Orthopedics,2026-12-13,Emergency,Low,84,4,General,D105,36840,5.0,December,Sunday,High,Medium Stay
+P552,23,Male,Pediatrics,2026-03-31,Scheduled,High,40,8,Private,D104,44255,3.0,March,Tuesday,Medium,Long Stay
+P553,16,Male,Neurology,2026-11-12,Walk-in,Medium,29,9,General,D102,73160,3.0,November,Thursday,Low,Long Stay
+P554,57,Male,Cardiology,2026-10-19,Emergency,Medium,102,3,Private,D105,10176,5.0,October,Monday,High,Medium Stay
+P555,39,Female,Neurology,2026-06-04,Walk-in,Low,168,5,General,D101,35529,3.0,June,Thursday,High,Medium Stay
+P556,53,Male,Orthopedics,2026-07-27,Walk-in,Low,105,11,General,D101,58406,5.0,July,Monday,High,Long Stay
+P557,42,Female,General Medicine,2026-10-08,Scheduled,Low,13,8,ICU,D101,14941,3.0,October,Thursday,Low,Long Stay
+P558,58,Female,General Medicine,2026-01-01,Walk-in,High,65,3,General,D101,3669,2.0,January,Thursday,High,Medium Stay
+P559,39,Male,Pediatrics,2026-06-05,Walk-in,High,57,7,Private,D102,87782,5.0,June,Friday,Medium,Medium Stay
+P560,14,Female,General Medicine,2026-05-27,Walk-in,Medium,150,11,General,D103,46859,4.0,May,Wednesday,High,Long Stay
+P561,5,Male,Cardiology,2026-04-18,Walk-in,Critical,175,8,Private,D104,57786,2.0,April,Saturday,High,Long Stay
+P562,35,Male,General Medicine,2026-08-09,Emergency,Critical,167,10,ICU,D102,53083,4.0,August,Sunday,High,Long Stay
+P563,87,Male,Pediatrics,2026-10-24,Emergency,Medium,67,11,General,D101,42076,3.0,October,Saturday,High,Long Stay
+P564,75,Male,Orthopedics,2026-11-07,Scheduled,Medium,125,14,Private,D102,22323,4.0,November,Saturday,High,Long Stay
+P565,18,Male,Orthopedics,2026-12-02,Emergency,Low,109,3,General,D105,8021,2.0,December,Wednesday,High,Medium Stay
+P566,76,Female,General Medicine,2026-06-14,Scheduled,High,8,2,Private,D101,41807,5.0,June,Sunday,Low,Short Stay
+P567,9,Female,Neurology,2026-08-27,Walk-in,High,97,10,General,D104,52355,1.0,August,Thursday,High,Long Stay
+P568,74,Female,Orthopedics,2026-08-15,Walk-in,High,173,13,ICU,D101,46732,4.0,August,Saturday,High,Long Stay
+P569,58,Male,General Medicine,2026-08-15,Scheduled,Low,177,7,General,D104,10711,1.0,August,Saturday,High,Medium Stay
+P570,17,Male,Pediatrics,2026-12-12,Walk-in,Low,32,12,General,D104,65079,4.0,December,Saturday,Medium,Long Stay
+P571,7,Male,General Medicine,2026-04-20,Walk-in,Low,174,9,ICU,D103,9904,4.0,April,Monday,High,Long Stay
+P572,46,Female,Orthopedics,2026-09-19,Scheduled,Low,84,1,Private,D103,66033,5.0,September,Saturday,High,Short Stay
+P573,13,Male,Pediatrics,2026-08-31,Emergency,Medium,80,3,General,D102,88478,3.0,August,Monday,High,Medium Stay
+P574,40,Female,General Medicine,2026-03-28,Scheduled,Medium,120,5,General,D102,91787,2.0,March,Saturday,High,Medium Stay
+P575,42,Female,Cardiology,2026-12-04,Walk-in,Medium,73,3,General,D104,57096,2.0,December,Friday,High,Medium Stay
+P576,9,Male,Pediatrics,2026-02-13,Scheduled,Medium,102,1,General,D101,92594,2.0,February,Friday,High,Short Stay
+P577,50,Male,Cardiology,2026-05-26,Scheduled,Medium,5,7,General,D105,5093,3.0,May,Tuesday,Low,Medium Stay
+P578,27,Female,Neurology,2026-09-21,Emergency,Medium,171,7,Private,D105,26918,1.0,September,Monday,High,Medium Stay
+P579,66,Male,Pediatrics,2026-12-06,Walk-in,Low,100,10,General,D101,74743,2.0,December,Sunday,High,Long Stay
+P580,5,Female,Cardiology,2026-11-21,Walk-in,Low,21,12,Private,D101,64636,1.0,November,Saturday,Low,Long Stay
+P581,29,Male,Orthopedics,2026-11-14,Walk-in,Low,116,8,Private,D103,60806,3.0,November,Saturday,High,Long Stay
+P582,37,Male,Orthopedics,2026-06-21,Walk-in,Low,95,5,General,D105,11394,3.0,June,Sunday,High,Medium Stay
+P583,38,Female,Neurology,2026-02-17,Walk-in,Medium,92,10,General,D104,94510,5.0,February,Tuesday,High,Long Stay
+P584,83,Male,Pediatrics,2026-05-01,Walk-in,High,167,12,General,D102,95708,2.0,May,Friday,High,Long Stay
+P585,8,Female,Pediatrics,2026-12-11,Walk-in,Critical,178,5,General,D103,99819,5.0,December,Friday,High,Medium Stay
+P586,65,Male,Pediatrics,2026-06-08,Walk-in,Medium,174,5,Private,D105,15280,2.0,June,Monday,High,Medium Stay
+P587,86,Female,Neurology,2026-04-26,Scheduled,Low,171,1,General,D101,38303,3.0,April,Sunday,High,Short Stay
+P588,17,Female,Pediatrics,2026-04-12,Emergency,Critical,94,10,Private,D105,29453,3.0,April,Sunday,High,Long Stay
+P589,71,Male,Orthopedics,2026-03-17,Scheduled,Low,53,5,General,D104,62695,4.0,March,Tuesday,Medium,Medium Stay
+P590,89,Female,Cardiology,2026-01-13,Scheduled,Critical,42,6,General,D103,70449,4.0,January,Tuesday,Medium,Medium Stay
+P591,45,Male,Orthopedics,2026-01-24,Scheduled,High,155,13,General,D101,27765,3.0,January,Saturday,High,Long Stay
+P592,4,Male,Orthopedics,2026-05-06,Scheduled,Medium,154,12,General,D104,4340,3.0,May,Wednesday,High,Long Stay
+P593,36,Male,Cardiology,2026-09-01,Walk-in,High,136,1,General,D102,93715,1.0,September,Tuesday,High,Short Stay
+P594,70,Female,Orthopedics,2026-11-09,Walk-in,Critical,63,11,General,D103,95409,1.0,November,Monday,High,Long Stay
+P595,31,Female,Neurology,2026-02-07,Walk-in,Medium,72,7,ICU,D104,40057,5.0,February,Saturday,High,Medium Stay
+P596,19,Male,Cardiology,2026-08-22,Scheduled,Low,134,1,Private,D104,2597,4.0,August,Saturday,High,Short Stay
+P597,61,Male,Orthopedics,2026-08-01,Emergency,Medium,53,11,General,D101,59988,4.0,August,Saturday,Medium,Long Stay
+P598,54,Female,General Medicine,2026-11-19,Emergency,Medium,130,2,General,D102,96655,3.0,November,Thursday,High,Short Stay
+P599,39,Male,Orthopedics,2026-10-22,Scheduled,Medium,163,2,General,D104,17025,3.0,October,Thursday,High,Short Stay
+P600,74,Male,Neurology,2026-04-10,Emergency,Critical,115,5,General,D103,9145,5.0,April,Friday,High,Medium Stay
+P601,19,Female,Pediatrics,2026-12-23,Emergency,Low,172,14,General,D104,57797,4.0,December,Wednesday,High,Long Stay
+P602,39,Male,Orthopedics,2026-07-16,Walk-in,Critical,52,10,General,D105,43723,1.0,July,Thursday,Medium,Long Stay
+P603,67,Female,Pediatrics,2026-09-11,Walk-in,Low,55,13,General,D103,75230,2.0,September,Friday,Medium,Long Stay
+P604,45,Male,General Medicine,2026-07-24,Scheduled,Medium,47,7,General,D103,6830,5.0,July,Friday,Medium,Medium Stay
+P605,13,Female,Orthopedics,2026-05-05,Emergency,Low,102,1,General,D104,25930,2.0,May,Tuesday,High,Short Stay
+P606,58,Male,Cardiology,2026-03-17,Scheduled,High,128,10,General,D101,25752,1.0,March,Tuesday,High,Long Stay
+P607,20,Male,Pediatrics,2026-12-02,Emergency,Medium,84,1,Private,D103,78025,1.0,December,Wednesday,High,Short Stay
+P608,72,Female,General Medicine,2026-12-19,Walk-in,High,115,1,General,D105,83304,2.0,December,Saturday,High,Short Stay
+P609,61,Male,Cardiology,2026-01-03,Scheduled,Critical,147,6,General,D101,64040,5.0,January,Saturday,High,Medium Stay
+P610,39,Female,Cardiology,2026-02-24,Scheduled,Medium,31,2,General,D101,69696,2.0,February,Tuesday,Medium,Short Stay
+P611,1,Male,Cardiology,2026-08-06,Scheduled,High,162,1,ICU,D101,66648,5.0,August,Thursday,High,Short Stay
+P612,3,Female,Cardiology,2026-04-23,Emergency,Medium,168,6,ICU,D103,57030,5.0,April,Thursday,High,Medium Stay
+P613,77,Female,Orthopedics,2026-04-01,Scheduled,High,117,14,Private,D101,58815,3.0,April,Wednesday,High,Long Stay
+P614,62,Female,Orthopedics,2026-12-23,Walk-in,Medium,90,2,General,D104,87669,4.0,December,Wednesday,High,Short Stay
+P615,63,Female,Orthopedics,2026-09-23,Scheduled,Low,118,6,General,D101,37690,4.0,September,Wednesday,High,Medium Stay
+P616,25,Male,General Medicine,2026-08-26,Emergency,Medium,128,10,Private,D105,90406,1.0,August,Wednesday,High,Long Stay
+P617,56,Male,General Medicine,2026-01-26,Scheduled,Medium,53,8,General,D102,92032,3.0,January,Monday,Medium,Long Stay
+P618,33,Female,General Medicine,2026-10-13,Scheduled,Medium,80,2,General,D105,59923,4.0,October,Tuesday,High,Short Stay
+P619,38,Female,Neurology,2026-05-08,Walk-in,Low,59,11,ICU,D103,38572,5.0,May,Friday,Medium,Long Stay
+P620,6,Female,General Medicine,2026-03-04,Scheduled,Medium,60,9,General,D101,56030,5.0,March,Wednesday,Medium,Long Stay
+P621,58,Male,Orthopedics,2026-08-22,Scheduled,Medium,99,8,General,D101,69904,2.0,August,Saturday,High,Long Stay
+P622,44,Male,Orthopedics,2026-03-10,Scheduled,Low,48,12,General,D104,31203,2.0,March,Tuesday,Medium,Long Stay
+P623,45,Male,Neurology,2026-08-26,Scheduled,Low,163,10,General,D101,79088,5.0,August,Wednesday,High,Long Stay
+P624,32,Male,Neurology,2026-12-08,Scheduled,Medium,91,1,General,D105,7608,5.0,December,Tuesday,High,Short Stay
+P625,45,Female,General Medicine,2026-09-29,Scheduled,Medium,88,7,Private,D103,47667,2.0,September,Tuesday,High,Medium Stay
+P626,61,Female,Pediatrics,2026-10-14,Scheduled,Low,155,14,Private,D102,57547,4.0,October,Wednesday,High,Long Stay
+P627,47,Female,Neurology,2026-11-01,Walk-in,Medium,160,13,General,D101,24485,1.0,November,Sunday,High,Long Stay
+P628,21,Male,Cardiology,2026-06-12,Scheduled,Critical,20,10,ICU,D102,11862,2.0,June,Friday,Low,Long Stay
+P629,80,Male,Orthopedics,2026-08-15,Walk-in,High,169,6,General,D101,77948,4.0,August,Saturday,High,Medium Stay
+P630,85,Male,Cardiology,2026-11-10,Scheduled,Low,153,14,General,D103,88890,4.0,November,Tuesday,High,Long Stay
+P631,75,Female,Orthopedics,2026-09-16,Walk-in,High,149,6,Private,D105,73880,4.0,September,Wednesday,High,Medium Stay
+P632,36,Female,Orthopedics,2026-08-07,Walk-in,Low,41,6,Private,D103,59560,3.0,August,Friday,Medium,Medium Stay
+P633,19,Male,Neurology,2026-10-08,Scheduled,Medium,81,6,Private,D102,85529,3.0,October,Thursday,High,Medium Stay
+P634,20,Female,Neurology,2026-08-17,Walk-in,Medium,151,10,ICU,D101,96218,4.0,August,Monday,High,Long Stay
+P635,57,Male,Cardiology,2026-03-23,Emergency,Critical,162,7,Private,D102,30415,5.0,March,Monday,High,Medium Stay
+P636,18,Male,Orthopedics,2026-09-01,Walk-in,High,49,12,ICU,D105,66523,3.0,September,Tuesday,Medium,Long Stay
+P637,47,Female,Cardiology,2026-08-19,Scheduled,Low,150,3,General,D103,21323,2.0,August,Wednesday,High,Medium Stay
+P638,49,Male,Pediatrics,2026-05-13,Emergency,Low,66,14,Private,D102,55214,3.0,May,Wednesday,High,Long Stay
+P639,14,Female,Cardiology,2026-05-07,Scheduled,Medium,168,6,ICU,D102,19997,5.0,May,Thursday,High,Medium Stay
+P640,15,Male,General Medicine,2026-11-23,Walk-in,Medium,104,3,Private,D105,59003,1.0,November,Monday,High,Medium Stay
+P641,31,Female,Cardiology,2026-05-22,Emergency,Medium,56,7,General,D101,5679,3.0,May,Friday,Medium,Medium Stay
+P642,1,Female,General Medicine,2026-09-24,Scheduled,Medium,23,7,General,D102,97025,4.0,September,Thursday,Low,Medium Stay
+P643,54,Female,General Medicine,2026-09-06,Walk-in,Medium,113,8,General,D105,42308,4.0,September,Sunday,High,Long Stay
+P644,3,Male,General Medicine,2026-11-17,Walk-in,Critical,48,2,General,D101,77024,4.0,November,Tuesday,Medium,Short Stay
+P645,16,Male,Pediatrics,2026-05-03,Scheduled,Medium,11,9,ICU,D101,41842,1.0,May,Sunday,Low,Long Stay
+P646,87,Female,Cardiology,2026-05-21,Emergency,Low,176,13,General,D103,67408,5.0,May,Thursday,High,Long Stay
+P647,57,Female,Cardiology,2026-08-14,Emergency,Low,121,5,General,D105,71532,2.0,August,Friday,High,Medium Stay
+P648,75,Male,Pediatrics,2026-02-09,Scheduled,Critical,72,9,ICU,D101,55938,5.0,February,Monday,High,Long Stay
+P649,12,Male,Orthopedics,2026-05-27,Scheduled,Low,38,10,General,D103,7695,1.0,May,Wednesday,Medium,Long Stay
+P650,74,Male,Neurology,2026-05-01,Walk-in,Medium,73,5,General,D104,97740,4.0,May,Friday,High,Medium Stay
+P651,16,Female,Cardiology,2026-05-20,Emergency,Medium,59,7,General,D105,60499,5.0,May,Wednesday,Medium,Medium Stay
+P652,72,Male,Neurology,2026-06-21,Scheduled,High,14,11,Private,D104,25382,2.0,June,Sunday,Low,Long Stay
+P653,76,Male,Pediatrics,2026-06-13,Emergency,Medium,46,9,General,D101,16235,4.0,June,Saturday,Medium,Long Stay
+P654,24,Female,Orthopedics,2026-10-04,Emergency,Medium,45,4,ICU,D105,64223,2.0,October,Sunday,Medium,Medium Stay
+P655,28,Male,Orthopedics,2026-02-11,Scheduled,Medium,126,2,General,D103,4366,3.0,February,Wednesday,High,Short Stay
+P656,8,Male,Orthopedics,2026-03-12,Scheduled,Low,142,9,General,D101,29467,2.0,March,Thursday,High,Long Stay
+P657,36,Male,Pediatrics,2026-03-19,Scheduled,Low,14,13,General,D105,61316,4.0,March,Thursday,Low,Long Stay
+P658,8,Female,General Medicine,2026-04-29,Walk-in,Medium,106,2,Private,D105,8764,3.0,April,Wednesday,High,Short Stay
+P659,58,Female,General Medicine,2026-07-16,Scheduled,Low,132,3,General,D104,92896,4.0,July,Thursday,High,Medium Stay
+P660,60,Female,Neurology,2026-12-22,Walk-in,Medium,153,10,General,D101,63836,4.0,December,Tuesday,High,Long Stay
+P661,50,Female,General Medicine,2026-03-20,Walk-in,High,140,2,General,D103,33923,3.0,March,Friday,High,Short Stay
+P662,28,Female,General Medicine,2026-12-28,Scheduled,Medium,96,3,Private,D103,97711,2.0,December,Monday,High,Medium Stay
+P663,41,Female,Orthopedics,2026-04-20,Walk-in,High,117,6,General,D101,18292,1.0,April,Monday,High,Medium Stay
+P664,64,Female,Orthopedics,2026-02-02,Scheduled,Medium,82,3,Private,D101,3614,1.0,February,Monday,High,Medium Stay
+P665,27,Male,Neurology,2026-08-01,Emergency,High,89,10,Private,D102,22939,1.0,August,Saturday,High,Long Stay
+P666,63,Male,Cardiology,2026-07-28,Walk-in,Critical,34,8,General,D104,20800,1.0,July,Tuesday,Medium,Long Stay
+P667,17,Female,Neurology,2026-06-19,Emergency,Low,53,11,General,D101,58440,5.0,June,Friday,Medium,Long Stay
+P668,73,Male,Neurology,2026-10-05,Scheduled,High,13,6,General,D101,25246,1.0,October,Monday,Low,Medium Stay
+P669,33,Male,Pediatrics,2026-08-27,Walk-in,Medium,149,7,General,D102,54805,3.0,August,Thursday,High,Medium Stay
+P670,84,Female,Pediatrics,2026-08-01,Emergency,Critical,73,1,General,D102,51648,1.0,August,Saturday,High,Short Stay
+P671,77,Male,Neurology,2026-02-01,Emergency,Medium,62,3,General,D105,58851,4.0,February,Sunday,High,Medium Stay
+P672,29,Male,Neurology,2026-04-16,Walk-in,Medium,66,3,General,D103,33688,1.0,April,Thursday,High,Medium Stay
+P673,13,Male,Neurology,2026-08-04,Scheduled,Low,56,2,General,D104,95498,2.0,August,Tuesday,Medium,Short Stay
+P674,46,Male,General Medicine,2026-07-19,Emergency,Medium,44,7,General,D105,31764,3.0,July,Sunday,Medium,Medium Stay
+P675,35,Male,Pediatrics,2026-10-27,Scheduled,High,170,9,General,D101,34470,3.0,October,Tuesday,High,Long Stay
+P676,6,Female,Neurology,2026-12-23,Scheduled,Medium,175,4,Private,D102,40501,5.0,December,Wednesday,High,Medium Stay
+P677,82,Female,Orthopedics,2026-01-11,Scheduled,High,67,12,ICU,D103,59207,4.0,January,Sunday,High,Long Stay
+P678,69,Female,Orthopedics,2026-10-22,Walk-in,Medium,151,5,ICU,D105,64157,3.0,October,Thursday,High,Medium Stay
+P679,47,Male,General Medicine,2026-07-14,Scheduled,Medium,54,3,General,D103,5216,2.0,July,Tuesday,Medium,Medium Stay
+P680,25,Female,General Medicine,2026-09-02,Scheduled,Low,165,11,General,D102,24072,1.0,September,Wednesday,High,Long Stay
+P681,66,Male,Cardiology,2026-01-04,Walk-in,Critical,145,9,General,D105,95778,3.0,January,Sunday,High,Long Stay
+P682,10,Male,Cardiology,2026-06-30,Walk-in,Medium,82,14,General,D105,39132,2.0,June,Tuesday,High,Long Stay
+P683,56,Male,Cardiology,2026-06-02,Emergency,High,101,4,General,D103,19861,1.0,June,Tuesday,High,Medium Stay
+P684,30,Male,General Medicine,2026-07-19,Emergency,Medium,47,5,Private,D102,66186,5.0,July,Sunday,Medium,Medium Stay
+P685,5,Female,General Medicine,2026-08-03,Emergency,Medium,40,1,General,D101,6960,3.0,August,Monday,Medium,Short Stay
+P686,33,Female,General Medicine,2026-10-03,Scheduled,Low,126,11,General,D105,20781,3.0,October,Saturday,High,Long Stay
+P687,65,Male,Orthopedics,2026-10-07,Scheduled,High,112,12,ICU,D101,33126,2.0,October,Wednesday,High,Long Stay
+P688,18,Female,General Medicine,2026-11-05,Scheduled,Critical,14,13,General,D102,24578,4.0,November,Thursday,Low,Long Stay
+P689,49,Male,Orthopedics,2026-04-23,Walk-in,Medium,99,2,General,D105,19883,5.0,April,Thursday,High,Short Stay
+P690,11,Female,Cardiology,2026-09-07,Walk-in,High,10,12,General,D105,31782,4.0,September,Monday,Low,Long Stay
+P691,85,Female,Cardiology,2026-04-23,Emergency,High,61,13,General,D101,58387,3.0,April,Thursday,High,Long Stay
+P692,26,Male,Cardiology,2026-05-20,Scheduled,Medium,133,9,Private,D104,18979,4.0,May,Wednesday,High,Long Stay
+P693,63,Female,Neurology,2026-08-12,Scheduled,Critical,75,2,General,D101,35746,1.0,August,Wednesday,High,Short Stay
+P694,89,Male,Neurology,2026-09-06,Scheduled,Critical,25,5,General,D101,68266,5.0,September,Sunday,Low,Medium Stay
+P695,86,Female,Pediatrics,2026-01-15,Scheduled,Low,96,13,Private,D104,2056,4.0,January,Thursday,High,Long Stay
+P696,59,Male,Pediatrics,2026-07-19,Walk-in,Medium,131,8,Private,D102,33457,1.0,July,Sunday,High,Long Stay
+P697,27,Male,Pediatrics,2026-06-22,Scheduled,High,84,3,ICU,D102,4243,2.0,June,Monday,High,Medium Stay
+P698,49,Female,Neurology,2026-12-09,Scheduled,High,60,6,Private,D105,57031,4.0,December,Wednesday,Medium,Medium Stay
+P699,77,Female,Neurology,2026-12-14,Walk-in,Medium,120,4,General,D103,3701,5.0,December,Monday,High,Medium Stay
+P700,33,Male,Pediatrics,2026-07-27,Scheduled,High,152,11,General,D103,58381,1.0,July,Monday,High,Long Stay
+P701,1,Female,Pediatrics,2026-03-26,Emergency,Medium,29,7,General,D105,52438,4.0,March,Thursday,Low,Medium Stay
+P702,21,Female,General Medicine,2026-08-28,Scheduled,High,160,10,General,D103,75839,2.0,August,Friday,High,Long Stay
+P703,55,Male,Pediatrics,2026-03-07,Emergency,Medium,9,14,Private,D101,82636,4.0,March,Saturday,Low,Long Stay
+P704,6,Male,General Medicine,2026-11-15,Walk-in,Medium,124,13,Private,D101,68483,1.0,November,Sunday,High,Long Stay
+P705,81,Female,Orthopedics,2026-10-01,Emergency,Medium,25,3,General,D104,22505,4.0,October,Thursday,Low,Medium Stay
+P706,69,Male,Neurology,2026-01-14,Scheduled,Low,22,6,General,D104,8553,5.0,January,Wednesday,Low,Medium Stay
+P707,5,Male,Pediatrics,2026-07-21,Scheduled,Medium,179,12,General,D105,35525,3.0,July,Tuesday,High,Long Stay
+P708,3,Male,Neurology,2026-10-31,Walk-in,High,61,10,ICU,D105,82402,1.0,October,Saturday,High,Long Stay
+P709,53,Female,Neurology,2026-10-16,Emergency,High,97,9,General,D105,98008,1.0,October,Friday,High,Long Stay
+P710,23,Female,Neurology,2026-12-06,Emergency,Medium,23,11,Private,D101,46348,1.0,December,Sunday,Low,Long Stay
+P711,53,Male,Orthopedics,2026-01-14,Emergency,High,132,10,Private,D103,73187,1.0,January,Wednesday,High,Long Stay
+P712,37,Female,Cardiology,2026-02-12,Emergency,High,101,1,ICU,D105,9273,4.0,February,Thursday,High,Short Stay
+P713,74,Male,Pediatrics,2026-11-26,Emergency,Low,135,3,Private,D105,66236,5.0,November,Thursday,High,Medium Stay
+P714,74,Female,Cardiology,2026-08-08,Scheduled,Medium,174,2,Private,D101,77569,2.0,August,Saturday,High,Short Stay
+P715,83,Male,Cardiology,2026-03-11,Emergency,Medium,25,8,General,D101,5535,5.0,March,Wednesday,Low,Long Stay
+P716,17,Male,Cardiology,2026-08-25,Emergency,Medium,44,7,General,D101,20677,1.0,August,Tuesday,Medium,Medium Stay
+P717,85,Female,Neurology,2026-04-04,Walk-in,Medium,71,2,General,D103,85024,4.0,April,Saturday,High,Short Stay
+P718,78,Male,General Medicine,2026-01-26,Scheduled,Critical,157,6,General,D105,2908,4.0,January,Monday,High,Medium Stay
+P719,73,Female,Neurology,2026-05-14,Scheduled,Low,131,3,ICU,D102,72153,1.0,May,Thursday,High,Medium Stay
+P720,1,Female,Neurology,2026-07-14,Scheduled,High,59,8,General,D102,97967,4.0,July,Tuesday,Medium,Long Stay
+P721,51,Male,Cardiology,2026-06-17,Walk-in,Low,176,10,ICU,D105,90989,1.0,June,Wednesday,High,Long Stay
+P722,45,Male,Neurology,2026-04-19,Emergency,Low,113,13,General,D105,37079,5.0,April,Sunday,High,Long Stay
+P723,77,Female,Cardiology,2026-08-21,Walk-in,Low,102,3,General,D105,83556,3.0,August,Friday,High,Medium Stay
+P724,4,Male,General Medicine,2026-06-17,Walk-in,Medium,116,10,ICU,D105,51323,4.0,June,Wednesday,High,Long Stay
+P725,62,Male,Pediatrics,2026-06-22,Emergency,Critical,119,14,General,D103,47320,1.0,June,Monday,High,Long Stay
+P726,65,Male,Cardiology,2026-07-14,Walk-in,Medium,121,9,General,D102,94098,1.0,July,Tuesday,High,Long Stay
+P727,32,Male,General Medicine,2026-05-23,Emergency,Medium,91,1,General,D104,91909,4.0,May,Saturday,High,Short Stay
+P728,34,Male,Pediatrics,2026-08-04,Emergency,Medium,85,5,Private,D102,48105,2.0,August,Tuesday,High,Medium Stay
+P729,72,Female,Orthopedics,2026-05-10,Walk-in,Low,70,3,General,D102,32164,1.0,May,Sunday,High,Medium Stay
+P730,39,Female,Cardiology,2026-02-11,Walk-in,Medium,23,6,General,D101,3885,4.0,February,Wednesday,Low,Medium Stay
+P731,26,Male,Cardiology,2026-08-29,Scheduled,High,139,10,General,D105,59819,1.0,August,Saturday,High,Long Stay
+P732,34,Male,Orthopedics,2026-01-10,Emergency,High,122,2,Private,D105,3049,2.0,January,Saturday,High,Short Stay
+P733,54,Male,Orthopedics,2026-10-04,Scheduled,Medium,46,9,Private,D105,55281,3.0,October,Sunday,Medium,Long Stay
+P734,3,Female,Cardiology,2026-01-27,Walk-in,Medium,46,6,General,D101,45271,2.0,January,Tuesday,Medium,Medium Stay
+P735,50,Male,Orthopedics,2026-06-29,Scheduled,Low,63,7,General,D103,68697,5.0,June,Monday,High,Medium Stay
+P736,12,Female,Neurology,2026-04-25,Scheduled,Medium,24,5,Private,D103,68351,4.0,April,Saturday,Low,Medium Stay
+P737,65,Female,Pediatrics,2026-11-29,Emergency,Low,77,9,General,D104,38534,2.0,November,Sunday,High,Long Stay
+P738,54,Female,Pediatrics,2026-02-05,Emergency,Low,21,1,General,D103,95034,3.0,February,Thursday,Low,Short Stay
+P739,5,Male,Pediatrics,2026-11-30,Walk-in,Low,31,5,General,D103,60097,1.0,November,Monday,Medium,Medium Stay
+P740,57,Female,Neurology,2026-01-21,Scheduled,Critical,179,11,ICU,D105,55813,4.0,January,Wednesday,High,Long Stay
+P741,17,Male,Orthopedics,2026-01-16,Walk-in,Low,6,10,General,D102,27037,2.0,January,Friday,Low,Long Stay
+P742,47,Female,General Medicine,2026-05-07,Scheduled,High,67,11,General,D103,38007,3.0,May,Thursday,High,Long Stay
+P743,23,Male,Orthopedics,2026-04-13,Walk-in,High,66,6,Private,D103,81478,2.0,April,Monday,High,Medium Stay
+P744,79,Female,Cardiology,2026-01-11,Emergency,Medium,104,7,Private,D101,29278,5.0,January,Sunday,High,Medium Stay
+P745,85,Male,Pediatrics,2026-11-15,Scheduled,Medium,23,12,General,D104,10272,4.0,November,Sunday,Low,Long Stay
+P746,14,Female,Orthopedics,2026-03-20,Emergency,Critical,21,4,General,D101,59183,1.0,March,Friday,Low,Medium Stay
+P747,66,Male,General Medicine,2026-05-03,Scheduled,High,73,12,Private,D105,40294,3.0,May,Sunday,High,Long Stay
+P748,75,Male,Cardiology,2026-03-06,Scheduled,Critical,171,13,ICU,D102,75277,2.0,March,Friday,High,Long Stay
+P749,51,Male,Neurology,2026-08-31,Walk-in,Low,121,1,Private,D104,64509,4.0,August,Monday,High,Short Stay
+P750,38,Male,Neurology,2026-12-09,Scheduled,Critical,85,11,General,D101,6694,2.0,December,Wednesday,High,Long Stay
+P751,64,Female,General Medicine,2026-02-28,Emergency,High,43,8,General,D103,97842,4.0,February,Saturday,Medium,Long Stay
+P752,38,Female,Cardiology,2026-10-16,Emergency,Medium,40,10,ICU,D103,60150,5.0,October,Friday,Medium,Long Stay
+P753,50,Male,Pediatrics,2026-04-22,Emergency,Medium,172,4,Private,D104,69470,2.0,April,Wednesday,High,Medium Stay
+P754,82,Female,Orthopedics,2026-08-27,Scheduled,Low,177,3,General,D103,23556,5.0,August,Thursday,High,Medium Stay
+P755,30,Male,Cardiology,2026-12-25,Walk-in,Critical,136,12,General,D101,66471,3.0,December,Friday,High,Long Stay
+P756,79,Male,Neurology,2026-05-12,Walk-in,Medium,157,7,Private,D101,51855,5.0,May,Tuesday,High,Medium Stay
+P757,51,Female,General Medicine,2026-07-08,Emergency,Medium,162,12,General,D103,51086,4.0,July,Wednesday,High,Long Stay
+P758,63,Male,General Medicine,2026-03-27,Scheduled,Low,33,2,General,D103,20907,3.0,March,Friday,Medium,Short Stay
+P759,52,Male,Orthopedics,2026-11-07,Scheduled,Medium,55,8,General,D105,73695,2.0,November,Saturday,Medium,Long Stay
+P760,38,Female,General Medicine,2026-11-07,Scheduled,Low,156,14,General,D102,50487,2.0,November,Saturday,High,Long Stay
+P761,88,Male,General Medicine,2026-02-28,Scheduled,Critical,18,6,General,D104,31158,4.0,February,Saturday,Low,Medium Stay
+P762,79,Male,Cardiology,2026-03-25,Scheduled,Medium,73,7,Private,D101,22293,1.0,March,Wednesday,High,Medium Stay
+P763,30,Male,Pediatrics,2026-06-09,Scheduled,Medium,150,14,General,D104,47761,1.0,June,Tuesday,High,Long Stay
+P764,51,Male,Orthopedics,2026-02-25,Emergency,Low,174,5,General,D105,35387,2.0,February,Wednesday,High,Medium Stay
+P765,81,Female,Cardiology,2026-10-24,Walk-in,High,61,9,General,D101,42750,4.0,October,Saturday,High,Long Stay
+P766,5,Female,Pediatrics,2026-01-14,Emergency,High,16,5,General,D105,70602,1.0,January,Wednesday,Low,Medium Stay
+P767,29,Female,Cardiology,2026-06-09,Scheduled,Medium,21,11,General,D105,23256,5.0,June,Tuesday,Low,Long Stay
+P768,4,Male,Cardiology,2026-10-22,Scheduled,Critical,34,5,General,D103,7594,2.0,October,Thursday,Medium,Medium Stay
+P769,10,Male,General Medicine,2026-12-13,Scheduled,High,92,3,Private,D104,4460,5.0,December,Sunday,High,Medium Stay
+P770,56,Female,Pediatrics,2026-07-12,Walk-in,Low,103,11,General,D104,74356,4.0,July,Sunday,High,Long Stay
+P771,17,Male,Orthopedics,2026-07-23,Walk-in,Medium,27,1,General,D103,56698,5.0,July,Thursday,Low,Short Stay
+P772,74,Male,Orthopedics,2026-04-12,Walk-in,Medium,133,2,General,D104,18191,1.0,April,Sunday,High,Short Stay
+P773,17,Male,Pediatrics,2026-02-08,Scheduled,Low,83,8,General,D103,86631,1.0,February,Sunday,High,Long Stay
+P774,84,Male,General Medicine,2026-10-31,Walk-in,Medium,36,1,ICU,D101,12529,3.0,October,Saturday,Medium,Short Stay
+P775,88,Female,Neurology,2026-12-20,Scheduled,High,13,7,General,D105,34175,2.0,December,Sunday,Low,Medium Stay
+P776,69,Female,Cardiology,2026-11-18,Walk-in,High,19,14,ICU,D105,19675,4.0,November,Wednesday,Low,Long Stay
+P777,34,Female,General Medicine,2026-05-05,Scheduled,Medium,160,14,General,D104,45158,2.0,May,Tuesday,High,Long Stay
+P778,6,Male,Pediatrics,2026-02-22,Walk-in,Medium,156,5,Private,D102,48798,5.0,February,Sunday,High,Medium Stay
+P779,53,Female,Cardiology,2026-12-23,Walk-in,Medium,167,3,General,D105,72910,4.0,December,Wednesday,High,Medium Stay
+P780,66,Female,Orthopedics,2026-06-04,Walk-in,Critical,31,12,Private,D103,27976,4.0,June,Thursday,Medium,Long Stay
+P781,77,Male,Neurology,2026-12-17,Emergency,Medium,113,12,General,D102,65116,1.0,December,Thursday,High,Long Stay
+P782,43,Male,Orthopedics,2026-11-04,Emergency,Low,80,11,General,D102,80678,5.0,November,Wednesday,High,Long Stay
+P783,75,Female,Pediatrics,2026-03-03,Walk-in,Low,152,7,Private,D105,64821,1.0,March,Tuesday,High,Medium Stay
+P784,23,Female,Cardiology,2026-10-17,Emergency,Low,69,9,Private,D105,14204,1.0,October,Saturday,High,Long Stay
+P785,55,Female,Pediatrics,2026-01-22,Walk-in,Low,113,2,General,D105,57665,3.0,January,Thursday,High,Short Stay
+P786,80,Female,Cardiology,2026-06-27,Scheduled,Medium,133,8,General,D103,9394,1.0,June,Saturday,High,Long Stay
+P787,75,Male,General Medicine,2026-09-30,Scheduled,Low,14,9,General,D102,66814,2.0,September,Wednesday,Low,Long Stay
+P788,16,Female,Neurology,2026-08-08,Walk-in,High,51,11,Private,D104,35593,4.0,August,Saturday,Medium,Long Stay
+P789,8,Female,General Medicine,2026-12-05,Scheduled,Medium,127,3,General,D103,43964,1.0,December,Saturday,High,Medium Stay
+P790,4,Male,General Medicine,2026-07-09,Scheduled,Medium,63,2,General,D101,79188,2.0,July,Thursday,High,Short Stay
+P791,4,Female,Pediatrics,2026-02-05,Scheduled,Critical,100,7,Private,D105,55365,5.0,February,Thursday,High,Medium Stay
+P792,56,Male,Neurology,2026-09-17,Scheduled,Low,107,5,ICU,D102,2443,4.0,September,Thursday,High,Medium Stay
+P793,25,Male,Cardiology,2026-11-28,Walk-in,Low,128,5,Private,D103,91439,5.0,November,Saturday,High,Medium Stay
+P794,67,Male,Cardiology,2026-06-24,Emergency,High,90,10,Private,D101,30180,2.0,June,Wednesday,High,Long Stay
+P795,67,Female,Orthopedics,2026-01-07,Walk-in,Low,150,5,Private,D103,50791,5.0,January,Wednesday,High,Medium Stay
+P796,27,Female,Cardiology,2026-08-04,Walk-in,Critical,116,4,General,D103,88655,5.0,August,Tuesday,High,Medium Stay
+P797,32,Male,Pediatrics,2026-09-08,Scheduled,Medium,178,13,General,D104,77899,5.0,September,Tuesday,High,Long Stay
+P798,50,Female,General Medicine,2026-02-24,Walk-in,Medium,164,5,Private,D104,45665,1.0,February,Tuesday,High,Medium Stay
+P799,61,Female,General Medicine,2026-08-10,Scheduled,Medium,31,13,General,D103,99077,1.0,August,Monday,Medium,Long Stay
+P800,51,Male,General Medicine,2026-07-05,Scheduled,Low,22,4,ICU,D101,5465,1.0,July,Sunday,Low,Medium Stay
+P801,19,Male,Neurology,2026-11-22,Walk-in,Low,171,13,General,D102,70247,4.0,November,Sunday,High,Long Stay
+P802,21,Female,Cardiology,2026-08-24,Emergency,Low,86,6,General,D102,53559,2.0,August,Monday,High,Medium Stay
+P803,5,Male,Pediatrics,2026-12-29,Emergency,High,176,4,ICU,D105,27198,1.0,December,Tuesday,High,Medium Stay
+P804,82,Female,Neurology,2026-03-20,Scheduled,Low,76,2,Private,D105,56740,5.0,March,Friday,High,Short Stay
+P805,42,Female,Orthopedics,2026-08-11,Scheduled,Critical,58,9,General,D102,24488,5.0,August,Tuesday,Medium,Long Stay
+P806,61,Female,Pediatrics,2026-04-01,Scheduled,Low,166,2,Private,D103,40515,5.0,April,Wednesday,High,Short Stay
+P807,22,Female,Pediatrics,2026-09-25,Walk-in,Medium,75,9,Private,D103,91144,5.0,September,Friday,High,Long Stay
+P808,21,Male,Pediatrics,2026-11-30,Scheduled,Critical,168,10,General,D104,29898,3.0,November,Monday,High,Long Stay
+P809,70,Male,General Medicine,2026-05-19,Scheduled,Medium,150,6,General,D104,3919,4.0,May,Tuesday,High,Medium Stay
+P810,1,Male,Pediatrics,2026-11-12,Emergency,High,42,9,Private,D105,52070,2.0,November,Thursday,Medium,Long Stay
+P811,5,Male,Cardiology,2026-10-03,Scheduled,High,141,9,ICU,D102,64613,2.0,October,Saturday,High,Long Stay
+P812,12,Female,Pediatrics,2026-09-05,Emergency,Medium,39,3,General,D103,98707,1.0,September,Saturday,Medium,Medium Stay
+P813,46,Female,General Medicine,2026-08-27,Emergency,Critical,86,1,ICU,D102,88135,3.0,August,Thursday,High,Short Stay
+P814,34,Male,Pediatrics,2026-08-12,Scheduled,High,137,1,ICU,D101,84501,2.0,August,Wednesday,High,Short Stay
+P815,49,Female,Orthopedics,2026-10-31,Emergency,Critical,146,3,General,D102,49003,4.0,October,Saturday,High,Medium Stay
+P816,78,Female,Orthopedics,2026-05-18,Emergency,Medium,162,5,Private,D101,50478,5.0,May,Monday,High,Medium Stay
+P817,45,Female,General Medicine,2026-06-15,Emergency,Critical,8,13,General,D104,16434,1.0,June,Monday,Low,Long Stay
+P818,27,Male,Cardiology,2026-05-06,Walk-in,Medium,171,3,General,D104,48246,4.0,May,Wednesday,High,Medium Stay
+P819,73,Male,Cardiology,2026-02-14,Walk-in,High,157,12,Private,D105,38649,2.0,February,Saturday,High,Long Stay
+P820,26,Male,Neurology,2026-05-23,Scheduled,Low,160,9,ICU,D102,61030,3.0,May,Saturday,High,Long Stay
+P821,47,Female,General Medicine,2026-08-19,Walk-in,Low,154,9,Private,D102,55061,1.0,August,Wednesday,High,Long Stay
+P822,86,Male,Pediatrics,2026-05-05,Walk-in,High,163,3,General,D101,3999,2.0,May,Tuesday,High,Medium Stay
+P823,56,Male,General Medicine,2026-08-26,Scheduled,Low,27,3,General,D104,16849,1.0,August,Wednesday,Low,Medium Stay
+P824,63,Male,Neurology,2026-10-19,Emergency,Low,52,12,General,D101,78439,2.0,October,Monday,Medium,Long Stay
+P825,48,Male,General Medicine,2026-11-09,Walk-in,Low,152,14,General,D104,54800,5.0,November,Monday,High,Long Stay
+P826,61,Male,General Medicine,2026-12-09,Walk-in,Medium,129,5,General,D101,7445,3.0,December,Wednesday,High,Medium Stay
+P827,81,Male,Neurology,2026-07-14,Scheduled,Critical,170,2,General,D104,20040,5.0,July,Tuesday,High,Short Stay
+P828,26,Female,Cardiology,2026-06-22,Walk-in,Medium,59,6,General,D101,66315,2.0,June,Monday,Medium,Medium Stay
+P829,36,Female,Pediatrics,2026-01-15,Scheduled,Medium,72,7,Private,D104,2246,4.0,January,Thursday,High,Medium Stay
+P830,1,Male,Neurology,2026-09-11,Walk-in,Medium,92,13,General,D101,33153,5.0,September,Friday,High,Long Stay
+P831,8,Male,Orthopedics,2026-06-16,Walk-in,Medium,5,9,General,D102,7212,4.0,June,Tuesday,Low,Long Stay
+P832,52,Female,Cardiology,2026-04-04,Scheduled,Low,139,6,General,D105,5339,2.0,April,Saturday,High,Medium Stay
+P833,79,Female,Orthopedics,2026-09-07,Walk-in,Low,99,3,General,D101,90678,3.0,September,Monday,High,Medium Stay
+P834,47,Male,Cardiology,2026-04-19,Scheduled,High,144,12,General,D105,58238,4.0,April,Sunday,High,Long Stay
+P835,56,Male,Pediatrics,2026-07-01,Scheduled,Critical,110,5,General,D102,21394,2.0,July,Wednesday,High,Medium Stay
+P836,86,Male,Pediatrics,2026-05-13,Walk-in,High,137,4,ICU,D102,55871,4.0,May,Wednesday,High,Medium Stay
+P837,14,Male,General Medicine,2026-06-24,Emergency,Low,112,5,General,D104,79722,5.0,June,Wednesday,High,Medium Stay
+P838,28,Female,Orthopedics,2026-05-24,Scheduled,Medium,46,8,Private,D105,36607,2.0,May,Sunday,Medium,Long Stay
+P839,87,Male,Cardiology,2026-11-02,Emergency,Medium,106,8,ICU,D103,54055,5.0,November,Monday,High,Long Stay
+P840,78,Male,Pediatrics,2026-12-26,Scheduled,Medium,128,6,Private,D104,6395,1.0,December,Saturday,High,Medium Stay
+P841,88,Male,Neurology,2026-05-22,Scheduled,Medium,144,1,General,D105,17290,2.0,May,Friday,High,Short Stay
+P842,2,Male,Pediatrics,2026-10-12,Walk-in,Medium,107,8,ICU,D101,89687,4.0,October,Monday,High,Long Stay
+P843,26,Female,Neurology,2026-01-06,Emergency,Medium,150,8,General,D101,67078,1.0,January,Tuesday,High,Long Stay
+P844,14,Female,Cardiology,2026-09-22,Scheduled,Low,78,2,General,D102,5691,5.0,September,Tuesday,High,Short Stay
+P845,59,Female,Pediatrics,2026-04-08,Emergency,Low,112,4,ICU,D103,9470,5.0,April,Wednesday,High,Medium Stay
+P846,56,Male,Pediatrics,2026-02-13,Walk-in,Low,126,12,Private,D101,5841,4.0,February,Friday,High,Long Stay
+P847,7,Male,Cardiology,2026-05-04,Walk-in,Low,21,2,General,D105,65197,1.0,May,Monday,Low,Short Stay
+P848,3,Female,Pediatrics,2026-07-28,Walk-in,Medium,75,4,General,D105,57773,3.0,July,Tuesday,High,Medium Stay
+P849,23,Male,Neurology,2026-09-08,Walk-in,Medium,66,12,General,D101,19776,4.0,September,Tuesday,High,Long Stay
+P850,18,Male,Pediatrics,2026-10-12,Walk-in,Low,45,13,General,D105,73596,5.0,October,Monday,Medium,Long Stay
+P851,38,Female,Orthopedics,2026-05-04,Emergency,Low,123,13,General,D105,29584,2.0,May,Monday,High,Long Stay
+P852,15,Female,General Medicine,2026-12-20,Scheduled,High,166,10,ICU,D102,6300,1.0,December,Sunday,High,Long Stay
+P853,64,Female,Neurology,2026-09-01,Scheduled,Medium,49,7,ICU,D103,5338,3.0,September,Tuesday,Medium,Medium Stay
+P854,89,Female,Orthopedics,2026-11-27,Walk-in,High,62,9,ICU,D102,64601,2.0,November,Friday,High,Long Stay
+P855,28,Male,Cardiology,2026-12-31,Walk-in,Medium,130,14,General,D103,7487,1.0,December,Thursday,High,Long Stay
+P856,74,Male,Neurology,2026-09-09,Emergency,Medium,166,14,Private,D105,38282,4.0,September,Wednesday,High,Long Stay
+P857,39,Female,General Medicine,2026-08-18,Walk-in,Medium,48,8,ICU,D103,97065,4.0,August,Tuesday,Medium,Long Stay
+P858,57,Male,General Medicine,2026-01-09,Scheduled,Critical,19,12,ICU,D105,97798,1.0,January,Friday,Low,Long Stay
+P859,17,Female,Cardiology,2026-02-17,Scheduled,Medium,82,9,General,D105,78816,3.0,February,Tuesday,High,Long Stay
+P860,86,Female,Cardiology,2026-05-31,Emergency,Low,74,8,General,D102,30804,1.0,May,Sunday,High,Long Stay
+P861,44,Male,Neurology,2026-04-24,Emergency,High,105,2,General,D102,11915,2.0,April,Friday,High,Short Stay
+P862,25,Female,Pediatrics,2026-07-27,Scheduled,Medium,164,7,General,D104,13158,2.0,July,Monday,High,Medium Stay
+P863,17,Male,Cardiology,2026-12-21,Scheduled,Medium,7,2,Private,D101,76157,4.0,December,Monday,Low,Short Stay
+P864,13,Male,Pediatrics,2026-05-05,Emergency,Low,90,13,Private,D104,12547,1.0,May,Tuesday,High,Long Stay
+P865,84,Male,Orthopedics,2026-06-06,Scheduled,High,78,12,General,D104,90713,4.0,June,Saturday,High,Long Stay
+P866,25,Male,General Medicine,2026-12-06,Walk-in,Low,55,11,General,D103,4459,3.0,December,Sunday,Medium,Long Stay
+P867,68,Female,Pediatrics,2026-10-25,Walk-in,Medium,71,2,General,D105,30768,2.0,October,Sunday,High,Short Stay
+P868,10,Male,General Medicine,2026-07-08,Walk-in,Low,80,4,General,D105,65146,5.0,July,Wednesday,High,Medium Stay
+P869,67,Female,Pediatrics,2026-08-31,Scheduled,Low,97,1,General,D105,52870,5.0,August,Monday,High,Short Stay
+P870,18,Female,Orthopedics,2026-10-11,Scheduled,High,180,5,Private,D101,52460,1.0,October,Sunday,High,Medium Stay
+P871,86,Female,Cardiology,2026-09-29,Walk-in,Critical,149,6,General,D103,84970,1.0,September,Tuesday,High,Medium Stay
+P872,34,Female,Orthopedics,2026-06-26,Scheduled,High,11,9,Private,D103,62817,5.0,June,Friday,Low,Long Stay
+P873,8,Male,Cardiology,2026-08-06,Emergency,Medium,17,10,General,D105,40247,1.0,August,Thursday,Low,Long Stay
+P874,40,Male,Cardiology,2026-10-09,Emergency,High,124,8,General,D104,17419,2.0,October,Friday,High,Long Stay
+P875,83,Female,General Medicine,2026-06-19,Scheduled,High,70,2,General,D101,37577,3.0,June,Friday,High,Short Stay
+P876,42,Female,Orthopedics,2026-06-30,Emergency,Medium,8,1,ICU,D104,4921,3.0,June,Tuesday,Low,Short Stay
+P877,41,Male,Pediatrics,2026-12-26,Scheduled,Critical,142,2,General,D102,6676,4.0,December,Saturday,High,Short Stay
+P878,6,Female,Orthopedics,2026-08-21,Emergency,High,92,7,Private,D103,87961,2.0,August,Friday,High,Medium Stay
+P879,52,Male,General Medicine,2026-05-19,Emergency,Medium,21,4,General,D103,51684,1.0,May,Tuesday,Low,Medium Stay
+P880,26,Female,Cardiology,2026-06-06,Scheduled,Critical,56,10,ICU,D104,15463,1.0,June,Saturday,Medium,Long Stay
+P881,64,Male,General Medicine,2026-05-09,Scheduled,Medium,138,5,Private,D101,27474,4.0,May,Saturday,High,Medium Stay
+P882,59,Female,Neurology,2026-04-29,Scheduled,Medium,73,12,General,D103,42935,4.0,April,Wednesday,High,Long Stay
+P883,56,Female,Neurology,2026-03-03,Emergency,Medium,141,7,Private,D104,69005,1.0,March,Tuesday,High,Medium Stay
+P884,59,Male,Pediatrics,2026-04-09,Emergency,Low,25,3,General,D101,60596,1.0,April,Thursday,Low,Medium Stay
+P885,70,Female,General Medicine,2026-06-11,Scheduled,Medium,28,10,ICU,D104,74828,2.0,June,Thursday,Low,Long Stay
+P886,33,Female,Pediatrics,2026-03-03,Scheduled,Medium,8,2,General,D101,92945,4.0,March,Tuesday,Low,Short Stay
+P887,53,Male,Pediatrics,2026-10-02,Scheduled,Medium,156,13,General,D105,91062,2.0,October,Friday,High,Long Stay
+P888,22,Female,Neurology,2026-12-20,Scheduled,Low,7,7,Private,D101,57152,1.0,December,Sunday,Low,Medium Stay
+P889,21,Male,Pediatrics,2026-04-05,Walk-in,Low,72,5,Private,D102,91001,5.0,April,Sunday,High,Medium Stay
+P890,70,Male,Neurology,2026-04-09,Scheduled,Low,105,14,General,D105,98491,5.0,April,Thursday,High,Long Stay
+P891,70,Female,Cardiology,2026-04-21,Scheduled,Medium,172,1,Private,D104,94321,1.0,April,Tuesday,High,Short Stay
+P892,4,Female,General Medicine,2026-09-05,Scheduled,High,180,1,General,D105,88569,4.0,September,Saturday,High,Short Stay
+P893,75,Female,Pediatrics,2026-05-22,Scheduled,High,58,9,General,D105,74467,5.0,May,Friday,Medium,Long Stay
+P894,62,Female,Neurology,2026-10-29,Scheduled,Critical,39,5,Private,D104,54576,4.0,October,Thursday,Medium,Medium Stay
+P895,62,Female,Orthopedics,2026-09-26,Scheduled,Low,60,1,General,D104,68627,5.0,September,Saturday,Medium,Short Stay
+P896,24,Female,Pediatrics,2026-11-02,Walk-in,Medium,112,7,General,D102,27772,4.0,November,Monday,High,Medium Stay
+P897,55,Female,Cardiology,2026-05-25,Emergency,Low,44,9,Private,D104,18363,5.0,May,Monday,Medium,Long Stay
+P898,9,Male,Cardiology,2026-02-21,Emergency,Medium,72,11,General,D103,30490,4.0,February,Saturday,High,Long Stay
+P899,3,Female,Orthopedics,2026-04-10,Scheduled,Low,50,1,Private,D103,61004,2.0,April,Friday,Medium,Short Stay
+P900,31,Male,Neurology,2026-06-01,Walk-in,High,82,10,General,D102,55806,4.0,June,Monday,High,Long Stay
+P901,40,Female,Pediatrics,2026-04-27,Emergency,Critical,145,14,General,D101,2260,2.0,April,Monday,High,Long Stay
+P902,36,Female,Neurology,2026-07-04,Walk-in,Medium,159,13,General,D101,77992,2.0,July,Saturday,High,Long Stay
+P903,24,Male,Cardiology,2026-04-02,Scheduled,Medium,10,4,Private,D103,24320,1.0,April,Thursday,Low,Medium Stay
+P904,6,Female,Neurology,2026-06-04,Walk-in,Medium,21,14,Private,D104,80971,2.0,June,Thursday,Low,Long Stay
+P905,66,Female,Cardiology,2026-01-08,Walk-in,Low,168,3,General,D102,44145,3.0,January,Thursday,High,Medium Stay
+P906,84,Male,Neurology,2026-12-29,Scheduled,High,103,5,General,D101,65688,2.0,December,Tuesday,High,Medium Stay
+P907,75,Female,Orthopedics,2026-10-01,Emergency,Medium,85,7,ICU,D101,50581,4.0,October,Thursday,High,Medium Stay
+P908,4,Female,General Medicine,2026-03-06,Emergency,Medium,6,8,General,D105,94561,2.0,March,Friday,Low,Long Stay
+P909,79,Female,Orthopedics,2026-05-21,Emergency,High,81,13,ICU,D103,95645,4.0,May,Thursday,High,Long Stay
+P910,6,Male,Orthopedics,2026-01-24,Walk-in,Low,70,2,General,D104,22754,4.0,January,Saturday,High,Short Stay
+P911,51,Female,General Medicine,2026-01-28,Emergency,Low,56,7,Private,D102,71837,3.0,January,Wednesday,Medium,Medium Stay
+P912,62,Female,General Medicine,2026-10-11,Scheduled,Low,96,14,General,D101,9207,2.0,October,Sunday,High,Long Stay
+P913,57,Female,Pediatrics,2026-05-30,Scheduled,Low,175,14,ICU,D105,29920,2.0,May,Saturday,High,Long Stay
+P914,66,Female,Pediatrics,2026-12-24,Walk-in,Low,26,1,Private,D103,89739,5.0,December,Thursday,Low,Short Stay
+P915,79,Male,Orthopedics,2026-03-06,Emergency,High,115,7,General,D103,89081,5.0,March,Friday,High,Medium Stay
+P916,75,Male,Orthopedics,2026-11-23,Emergency,Low,111,8,General,D102,26016,1.0,November,Monday,High,Long Stay
+P917,8,Female,Cardiology,2026-09-09,Emergency,Medium,71,2,Private,D101,98634,4.0,September,Wednesday,High,Short Stay
+P918,26,Female,Cardiology,2026-02-22,Walk-in,High,144,9,Private,D102,62522,3.0,February,Sunday,High,Long Stay
+P919,51,Male,Pediatrics,2026-01-07,Scheduled,Critical,73,1,General,D102,76092,5.0,January,Wednesday,High,Short Stay
+P920,45,Male,Pediatrics,2026-10-21,Emergency,Low,88,13,General,D105,56068,2.0,October,Wednesday,High,Long Stay
+P921,44,Female,Cardiology,2026-05-26,Emergency,Low,107,6,Private,D103,22102,1.0,May,Tuesday,High,Medium Stay
+P922,5,Male,Cardiology,2026-08-29,Emergency,High,43,1,General,D104,3924,3.0,August,Saturday,Medium,Short Stay
+P923,70,Female,Neurology,2026-09-03,Emergency,Low,17,3,Private,D103,87015,2.0,September,Thursday,Low,Medium Stay
+P924,26,Male,Neurology,2026-08-14,Walk-in,Low,45,11,General,D103,56333,2.0,August,Friday,Medium,Long Stay
+P925,68,Male,Cardiology,2026-06-24,Walk-in,High,61,6,ICU,D105,86458,4.0,June,Wednesday,High,Medium Stay
+P926,19,Male,Neurology,2026-04-05,Scheduled,High,16,3,ICU,D104,86196,4.0,April,Sunday,Low,Medium Stay
+P927,84,Male,General Medicine,2026-01-27,Walk-in,Low,17,8,ICU,D101,48099,5.0,January,Tuesday,Low,Long Stay
+P928,20,Female,Pediatrics,2026-05-10,Emergency,High,124,5,General,D104,59346,5.0,May,Sunday,High,Medium Stay
+P929,12,Male,Pediatrics,2026-09-02,Walk-in,Medium,101,2,ICU,D101,77481,2.0,September,Wednesday,High,Short Stay
+P930,47,Male,Cardiology,2026-02-28,Walk-in,Critical,61,4,General,D104,52062,2.0,February,Saturday,High,Medium Stay
+P931,1,Female,Orthopedics,2026-02-03,Scheduled,Medium,44,9,General,D102,2306,5.0,February,Tuesday,Medium,Long Stay
+P932,14,Male,Cardiology,2026-07-25,Walk-in,Low,122,4,General,D104,90495,5.0,July,Saturday,High,Medium Stay
+P933,64,Male,Neurology,2026-09-09,Emergency,Medium,84,10,General,D105,71767,2.0,September,Wednesday,High,Long Stay
+P934,38,Female,Orthopedics,2026-02-07,Emergency,Low,132,10,ICU,D101,14207,3.0,February,Saturday,High,Long Stay
+P935,37,Male,Neurology,2026-10-23,Emergency,Low,177,8,General,D103,41426,2.0,October,Friday,High,Long Stay
+P936,11,Female,General Medicine,2026-11-19,Scheduled,Low,39,5,Private,D105,8336,3.0,November,Thursday,Medium,Medium Stay
+P937,77,Female,Neurology,2026-12-18,Walk-in,Medium,7,11,Private,D101,77166,3.0,December,Friday,Low,Long Stay
+P938,3,Female,General Medicine,2026-01-28,Walk-in,Critical,124,11,Private,D101,19256,2.0,January,Wednesday,High,Long Stay
+P939,33,Female,General Medicine,2026-03-19,Scheduled,Medium,9,10,General,D103,51817,1.0,March,Thursday,Low,Long Stay
+P940,6,Male,Neurology,2026-03-18,Walk-in,Critical,15,13,General,D102,35719,5.0,March,Wednesday,Low,Long Stay
+P941,50,Female,Neurology,2026-10-16,Walk-in,Low,130,13,Private,D105,44017,4.0,October,Friday,High,Long Stay
+P942,10,Male,General Medicine,2026-06-05,Emergency,Medium,75,14,General,D103,47704,2.0,June,Friday,High,Long Stay
+P943,5,Male,Orthopedics,2026-02-13,Scheduled,Medium,121,1,General,D103,32013,3.0,February,Friday,High,Short Stay
+P944,23,Male,General Medicine,2026-05-08,Emergency,High,142,7,General,D102,81991,2.0,May,Friday,High,Medium Stay
+P945,10,Male,Pediatrics,2026-03-02,Scheduled,Low,110,3,General,D105,72258,5.0,March,Monday,High,Medium Stay
+P946,44,Male,General Medicine,2026-10-13,Walk-in,Low,120,10,ICU,D103,80348,3.0,October,Tuesday,High,Long Stay
+P947,2,Male,Orthopedics,2026-08-02,Emergency,Medium,166,8,General,D102,97812,4.0,August,Sunday,High,Long Stay
+P948,13,Male,Pediatrics,2026-11-07,Walk-in,Low,71,14,General,D105,38776,4.0,November,Saturday,High,Long Stay
+P949,40,Male,Cardiology,2026-11-02,Scheduled,High,35,12,General,D104,12060,4.0,November,Monday,Medium,Long Stay
+P950,2,Male,Cardiology,2026-11-13,Scheduled,Medium,79,3,General,D101,80592,1.0,November,Friday,High,Medium Stay
+P951,84,Male,Orthopedics,2026-04-26,Scheduled,Low,75,1,General,D102,8655,3.0,April,Sunday,High,Short Stay
+P952,65,Female,General Medicine,2026-09-25,Scheduled,Medium,70,5,General,D101,90110,3.0,September,Friday,High,Medium Stay
+P953,63,Female,Neurology,2026-07-14,Emergency,Low,74,2,General,D104,51923,1.0,July,Tuesday,High,Short Stay
+P954,73,Female,Orthopedics,2026-08-19,Emergency,High,45,11,Private,D103,80563,3.0,August,Wednesday,Medium,Long Stay
+P955,17,Male,Pediatrics,2026-08-15,Emergency,Critical,164,4,General,D103,6030,1.0,August,Saturday,High,Medium Stay
+P956,9,Female,Pediatrics,2026-06-02,Scheduled,Low,24,1,General,D105,91779,2.0,June,Tuesday,Low,Short Stay
+P957,75,Female,Cardiology,2026-10-29,Emergency,Critical,157,9,General,D102,35289,5.0,October,Thursday,High,Long Stay
+P958,15,Female,Pediatrics,2026-08-08,Walk-in,Low,144,6,General,D102,21739,4.0,August,Saturday,High,Medium Stay
+P959,24,Male,Orthopedics,2026-06-06,Scheduled,Low,43,8,ICU,D105,63687,1.0,June,Saturday,Medium,Long Stay
+P960,38,Male,Pediatrics,2026-10-19,Scheduled,High,149,11,General,D101,38491,1.0,October,Monday,High,Long Stay
+P961,35,Male,Orthopedics,2026-11-14,Scheduled,Medium,49,4,General,D103,97549,1.0,November,Saturday,Medium,Medium Stay
+P962,49,Male,Neurology,2026-01-31,Scheduled,High,143,9,General,D103,74115,2.0,January,Saturday,High,Long Stay
+P963,69,Female,Cardiology,2026-11-09,Walk-in,Medium,74,2,ICU,D102,85778,1.0,November,Monday,High,Short Stay
+P964,62,Female,Pediatrics,2026-02-20,Emergency,Critical,129,9,General,D102,6781,5.0,February,Friday,High,Long Stay
+P965,60,Female,Orthopedics,2026-04-17,Emergency,High,155,12,Private,D105,22448,5.0,April,Friday,High,Long Stay
+P966,50,Female,General Medicine,2026-11-17,Walk-in,Medium,95,5,General,D104,53550,4.0,November,Tuesday,High,Medium Stay
+P967,78,Male,Cardiology,2026-04-19,Emergency,Medium,74,13,ICU,D101,51294,2.0,April,Sunday,High,Long Stay
+P968,75,Male,Neurology,2026-05-16,Emergency,Low,170,6,ICU,D104,23446,5.0,May,Saturday,High,Medium Stay
+P969,9,Male,Orthopedics,2026-12-05,Scheduled,Low,134,3,General,D104,78579,3.0,December,Saturday,High,Medium Stay
+P970,34,Female,Neurology,2026-02-11,Emergency,Low,88,4,General,D102,87389,3.0,February,Wednesday,High,Medium Stay
+P971,76,Male,Neurology,2026-03-22,Scheduled,Medium,93,6,General,D102,87615,3.0,March,Sunday,High,Medium Stay
+P972,35,Male,Pediatrics,2026-05-03,Emergency,Low,83,7,General,D102,19101,1.0,May,Sunday,High,Medium Stay
+P973,1,Female,Pediatrics,2026-03-30,Walk-in,Medium,117,1,General,D104,68178,1.0,March,Monday,High,Short Stay
+P974,40,Female,Orthopedics,2026-10-10,Walk-in,Low,97,7,General,D101,30016,3.0,October,Saturday,High,Medium Stay
+P975,64,Male,General Medicine,2026-02-08,Scheduled,Low,76,1,General,D102,20932,4.0,February,Sunday,High,Short Stay
+P976,22,Male,Orthopedics,2026-03-22,Scheduled,Medium,169,5,General,D103,46653,4.0,March,Sunday,High,Medium Stay
+P977,60,Male,General Medicine,2026-01-02,Walk-in,Medium,53,6,General,D101,92481,1.0,January,Friday,Medium,Medium Stay
+P978,64,Male,Neurology,2026-07-29,Emergency,Low,56,13,General,D103,54802,3.0,July,Wednesday,Medium,Long Stay
+P979,72,Male,Cardiology,2026-08-19,Walk-in,Low,37,2,General,D101,9549,4.0,August,Wednesday,Medium,Short Stay
+P980,11,Male,Orthopedics,2026-12-19,Walk-in,Low,26,13,ICU,D102,80933,1.0,December,Saturday,Low,Long Stay
+P981,14,Female,Orthopedics,2026-11-01,Walk-in,High,118,10,General,D105,27362,3.0,November,Sunday,High,Long Stay
+P982,60,Female,General Medicine,2026-08-29,Scheduled,Medium,137,9,Private,D102,49842,2.0,August,Saturday,High,Long Stay
+P983,30,Female,Neurology,2026-05-30,Emergency,Critical,22,14,General,D104,48539,3.0,May,Saturday,Low,Long Stay
+P984,35,Male,Neurology,2026-01-17,Scheduled,Low,170,10,General,D104,35717,3.0,January,Saturday,High,Long Stay
+P985,85,Female,General Medicine,2026-04-29,Walk-in,Critical,122,6,General,D101,56596,5.0,April,Wednesday,High,Medium Stay
+P986,37,Male,Neurology,2026-05-28,Emergency,Low,121,7,General,D104,25016,5.0,May,Thursday,High,Medium Stay
+P987,5,Male,Pediatrics,2026-12-28,Walk-in,High,41,14,Private,D102,57200,2.0,December,Monday,Medium,Long Stay
+P988,83,Female,Cardiology,2026-05-25,Emergency,High,68,10,Private,D103,82268,2.0,May,Monday,High,Long Stay
+P989,78,Male,Orthopedics,2026-12-26,Emergency,Medium,142,8,General,D102,62287,3.0,December,Saturday,High,Long Stay
+P990,26,Male,Cardiology,2026-08-21,Emergency,Low,83,11,ICU,D101,94447,4.0,August,Friday,High,Long Stay
+P991,62,Female,Orthopedics,2026-02-06,Emergency,High,174,13,General,D104,85402,2.0,February,Friday,High,Long Stay
+P992,4,Female,Pediatrics,2026-12-18,Scheduled,Medium,127,10,ICU,D103,44607,3.0,December,Friday,High,Long Stay
+P993,89,Female,Neurology,2026-04-30,Emergency,Medium,180,1,ICU,D105,29621,1.0,April,Thursday,High,Short Stay
+P994,42,Male,General Medicine,2026-05-16,Walk-in,High,48,14,General,D103,14823,5.0,May,Saturday,Medium,Long Stay
+P995,89,Female,Pediatrics,2026-11-17,Scheduled,High,86,8,General,D103,31986,4.0,November,Tuesday,High,Long Stay
+P996,18,Female,Cardiology,2026-10-29,Emergency,Low,91,4,General,D102,66325,3.0,October,Thursday,High,Medium Stay
+P997,40,Male,General Medicine,2026-12-05,Scheduled,Medium,20,10,Private,D105,59771,1.0,December,Saturday,Low,Long Stay
+P998,72,Female,Neurology,2026-04-12,Walk-in,Critical,58,8,General,D101,56973,5.0,April,Sunday,Medium,Long Stay
+P999,39,Female,Pediatrics,2026-08-06,Walk-in,Low,106,13,ICU,D101,16690,1.0,August,Thursday,High,Long Stay
+P1000,14,Female,General Medicine,2026-02-28,Emergency,Low,167,6,Private,D103,41107,3.0,February,Saturday,High,Medium Stay
